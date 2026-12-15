@@ -119,7 +119,7 @@ export default function Chain({ seed, day, mode, stateKey, onFinish }: GameProps
               placeholder={`Word starting with ${chain[active].slice(0, state.revealed[active]).toUpperCase()}`}
               aria-label="Next link"
               autoComplete="off"
-              className="h-12 flex-1 rounded-full border border-line bg-surface px-5 text-base uppercase"
+              className="h-12 min-w-0 flex-1 rounded-full border border-line bg-surface px-5 text-base uppercase"
             />
             <Button variant="primary" size="lg" type="submit">
               Link

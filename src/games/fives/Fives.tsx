@@ -186,7 +186,7 @@ export default function Fives({ mode, dateKey, day, seed, stateKey, settings, on
   }
 
   const n = answers.length
-  const minW = n === 1 ? 300 : n === 2 ? 230 : n <= 4 ? 170 : n <= 8 ? 140 : 112
+  const minW = n === 1 ? 300 : n === 2 ? 230 : n <= 4 ? 160 : n <= 8 ? 120 : 82
   const showAllRows = n <= 2
 
   return (
@@ -251,7 +251,7 @@ export default function Fives({ mode, dateKey, day, seed, stateKey, settings, on
       </div>
 
       {/* Boards */}
-      <div className="grid justify-center gap-3" style={{ gridTemplateColumns: `repeat(auto-fit, minmax(min(${minW}px, 100%), ${n === 1 ? 330 : Math.round(minW * 1.35)}px))` }}>
+      <div className={`grid justify-center ${n > 4 ? 'gap-2' : 'gap-3'}`} style={{ gridTemplateColumns: `repeat(auto-fit, minmax(min(${minW}px, 100%), ${n === 1 ? 330 : Math.round(minW * 1.35)}px))` }}>
         {answers.map((answer, bi) => {
           const solved = solvedAt[bi]
           const rows = solved != null ? guesses.slice(0, solved + 1) : guesses

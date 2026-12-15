@@ -98,7 +98,7 @@ export default function Next({ seed, day, mode, stateKey, settings, onFinish }: 
               onChange={(e) => setVal(e.target.value.replace(/[^\d-]/g, ''))}
               placeholder="Next number"
               aria-label="Next number"
-              className="h-12 flex-1 rounded-full border border-line bg-surface px-5 text-lg tabular"
+              className="h-12 min-w-0 flex-1 rounded-full border border-line bg-surface px-5 text-lg tabular"
             />
             <Button variant="primary" size="lg" type="submit" disabled={!val}>
               Guess ({2 - state.tries[i].length} left)

@@ -162,7 +162,7 @@ function CountView({ t, seen, onSeen, onAnswer }: { t: Extract<SenseTest, { kind
             if (Number(val) > 0) onAnswer(Math.round(Number(val)))
           }}
         >
-          <input autoFocus inputMode="numeric" value={val} onChange={(e) => setVal(e.target.value.replace(/\D/g, ''))} placeholder="How many?" aria-label="Number of dots" className="h-12 flex-1 rounded-full border border-line bg-surface px-5 text-lg tabular" />
+          <input autoFocus inputMode="numeric" value={val} onChange={(e) => setVal(e.target.value.replace(/\D/g, ''))} placeholder="How many?" aria-label="Number of dots" className="h-12 min-w-0 flex-1 rounded-full border border-line bg-surface px-5 text-lg tabular" />
           <Button variant="primary" size="lg" type="submit" disabled={!val}>
             Lock in
           </Button>

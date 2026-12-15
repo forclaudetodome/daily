@@ -55,7 +55,7 @@ export default function Margin({ seed, day, mode, stateKey, settings, onFinish }
   const sy = (q: number) => H - 20 - (q / maxQ) * (H - 30)
 
   return (
-    <div className="mx-auto grid max-w-4xl gap-4 md:grid-cols-[1fr_340px]">
+    <div className="mx-auto grid max-w-4xl grid-cols-1 gap-4 md:grid-cols-[minmax(0,1fr)_340px]">
       <div className="flex flex-col gap-4">
         <div className="card p-5">
           <div className="text-xs font-semibold uppercase tracking-[0.12em] text-ink-3">This week's market</div>
@@ -86,7 +86,7 @@ export default function Margin({ seed, day, mode, stateKey, settings, onFinish }
                 value={val}
                 onChange={(e) => setVal(e.target.value.replace(/[^\d.]/g, ''))}
                 placeholder={curCost.toFixed(2)}
-                className="-ml-2 h-12 flex-1 rounded-r-full border border-line bg-surface px-4 text-lg tabular"
+                className="-ml-2 h-12 min-w-0 flex-1 rounded-r-full border border-line bg-surface px-4 text-lg tabular"
               />
               <Button variant="primary" size="lg" type="submit" disabled={!val}>
                 Sell

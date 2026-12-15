@@ -40,7 +40,7 @@ export default function Home() {
 
   return (
     <div className="mx-auto max-w-5xl px-4">
-      <section className="flex flex-col items-start gap-5 pt-10 pb-8 sm:flex-row sm:items-end sm:justify-between">
+      <section className="flex flex-col items-start gap-5 pt-8 pb-8 sm:flex-row sm:items-end sm:justify-between sm:pt-10">
         <div>
           <Logo size="lg" />
           <p className="mt-4 text-lg font-medium">{formatLong(today)}</p>
@@ -82,7 +82,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="grid gap-3 pb-10 sm:grid-cols-2">
+      <section className="grid grid-cols-1 gap-3 pb-10 sm:grid-cols-2">
         <div className="card p-5">
           <SectionTitle action={<a {...linkProps('/stats')} className="text-xs text-ink-2 hover:text-ink">Details →</a>}>Your record</SectionTitle>
           <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">

@@ -82,7 +82,7 @@ export default function Bust({ seed, day, mode, stateKey, onFinish }: GameProps)
           ) : cur.banked ? (
             <span className="font-semibold text-correct">Banked {roundScore(cur)}.</span>
           ) : (
-            <span>
+            <span className={cur.cards.length ? '' : 'hidden'}>
               Hand <b className="tabular">{handSum}</b>
               {cur.cards.length >= BONUS_SIZE - 1 && <span className="text-present"> · {cur.cards.length >= BONUS_SIZE ? 'double points if banked!' : `one more card for double points`}</span>}
               {cur.cards.length > 0 && (

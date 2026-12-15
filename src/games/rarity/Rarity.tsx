@@ -302,7 +302,7 @@ function Play({
             aria-label="Your answer"
             autoComplete="off"
             autoCapitalize="words"
-            className="h-12 flex-1 rounded-full border border-line bg-surface px-5 text-base"
+            className="h-12 min-w-0 flex-1 rounded-full border border-line bg-surface px-5 text-base"
           />
           <Button variant="primary" size="lg" type="submit">
             Submit

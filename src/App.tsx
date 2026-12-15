@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { lazy, Suspense, useEffect } from 'react'
 import { SITE_NAME } from './config'
 import { GameShell } from './components/GameShell'
 import { Nav } from './components/Nav'
@@ -9,9 +9,9 @@ import { applyTheme, useSettings } from './lib/settings'
 import { useLocation } from './lib/router'
 import Home from './pages/Home'
 import Library from './pages/Library'
-import Stats from './pages/Stats'
-import Create from './pages/Create'
-import SettingsPage from './pages/Settings'
+const Stats = lazy(() => import('./pages/Stats'))
+const Create = lazy(() => import('./pages/Create'))
+const SettingsPage = lazy(() => import('./pages/Settings'))
 import NotFound from './pages/NotFound'
 
 export default function App() {
@@ -50,7 +50,9 @@ export default function App() {
   return (
     <div className="min-h-dvh">
       <Nav path={path} />
-      <main className={path.startsWith('/play') ? '' : 'pb-20 sm:pb-8'}>{page}</main>
+      <main className={path.startsWith('/play') ? '' : 'pb-20 sm:pb-8'}>
+        <Suspense fallback={<div className="py-24 text-center text-ink-3">Loading…</div>}>{page}</Suspense>
+      </main>
       <Toast message={toastMsg} />
     </div>
   )

@@ -85,7 +85,7 @@ export default function Stats() {
         </div>
       </div>
 
-      <section className="mt-6 grid gap-3 lg:grid-cols-3">
+      <section className="mt-6 grid grid-cols-1 gap-3 lg:grid-cols-3">
         <div className="card p-5 lg:col-span-2">
           <SectionTitle>Today</SectionTitle>
           <div className="grid grid-cols-2 gap-4 sm:grid-cols-5">
@@ -102,7 +102,7 @@ export default function Stats() {
         </div>
       </section>
 
-      <section className="mt-3 grid gap-3 lg:grid-cols-3">
+      <section className="mt-3 grid grid-cols-1 gap-3 lg:grid-cols-3">
         <div className="card p-5 lg:col-span-2">
           <SectionTitle>Overall</SectionTitle>
           <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
