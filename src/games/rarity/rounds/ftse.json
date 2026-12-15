@@ -1,0 +1,506 @@
+{
+ "id": "ftse",
+ "prompt": "Name a company that has been in the FTSE 100 in recent years",
+ "topic": "Financial markets",
+ "difficulty": "hard",
+ "source": "ai-estimated",
+ "method": "Shares are AI-estimated (by Claude) percentages of players who would give each answer first, judged from how famous the answer is, how directly it fits the prompt, and how large the answer pool is. Rarity = 40 × log10(100 ÷ share), capped at 100. They are estimates, not measured survey data.",
+ "answers": [
+  {
+   "name": "HSBC",
+   "share": 9.0
+  },
+  {
+   "name": "BP",
+   "share": 9.0,
+   "aliases": [
+    "British Petroleum"
+   ]
+  },
+  {
+   "name": "Shell",
+   "share": 8.0,
+   "aliases": [
+    "Royal Dutch Shell"
+   ]
+  },
+  {
+   "name": "Tesco",
+   "share": 8.0
+  },
+  {
+   "name": "Barclays",
+   "share": 7.0
+  },
+  {
+   "name": "Lloyds Banking Group",
+   "share": 5.0,
+   "aliases": [
+    "Lloyds"
+   ]
+  },
+  {
+   "name": "Unilever",
+   "share": 5.0
+  },
+  {
+   "name": "AstraZeneca",
+   "share": 5.0
+  },
+  {
+   "name": "GSK",
+   "share": 3.0,
+   "aliases": [
+    "GlaxoSmithKline"
+   ]
+  },
+  {
+   "name": "Vodafone",
+   "share": 3.0
+  },
+  {
+   "name": "Rolls-Royce",
+   "share": 3.0,
+   "aliases": [
+    "Rolls Royce"
+   ]
+  },
+  {
+   "name": "BT Group",
+   "share": 3.0,
+   "aliases": [
+    "BT",
+    "British Telecom"
+   ]
+  },
+  {
+   "name": "Sainsbury's",
+   "share": 2.5,
+   "aliases": [
+    "J Sainsbury",
+    "Sainsbury"
+   ]
+  },
+  {
+   "name": "BAE Systems",
+   "share": 2.0,
+   "aliases": [
+    "BAE"
+   ]
+  },
+  {
+   "name": "Diageo",
+   "share": 2.0
+  },
+  {
+   "name": "NatWest Group",
+   "share": 2.0,
+   "aliases": [
+    "NatWest",
+    "RBS"
+   ]
+  },
+  {
+   "name": "Marks and Spencer",
+   "share": 2.0,
+   "aliases": [
+    "M&S",
+    "Marks & Spencer"
+   ]
+  },
+  {
+   "name": "Rio Tinto",
+   "share": 1.5
+  },
+  {
+   "name": "Aviva",
+   "share": 1.5
+  },
+  {
+   "name": "Legal & General",
+   "share": 1.2,
+   "aliases": [
+    "Legal and General",
+    "L&G"
+   ]
+  },
+  {
+   "name": "Prudential",
+   "share": 1.0
+  },
+  {
+   "name": "British American Tobacco",
+   "share": 1.0,
+   "aliases": [
+    "BAT"
+   ]
+  },
+  {
+   "name": "Burberry",
+   "share": 1.0
+  },
+  {
+   "name": "Next",
+   "share": 1.0
+  },
+  {
+   "name": "Reckitt",
+   "share": 0.8,
+   "aliases": [
+    "Reckitt Benckiser"
+   ]
+  },
+  {
+   "name": "easyJet",
+   "share": 1.0,
+   "aliases": [
+    "Easyjet"
+   ]
+  },
+  {
+   "name": "International Airlines Group",
+   "share": 0.8,
+   "aliases": [
+    "IAG",
+    "British Airways"
+   ]
+  },
+  {
+   "name": "Standard Chartered",
+   "share": 0.6
+  },
+  {
+   "name": "Glencore",
+   "share": 0.6
+  },
+  {
+   "name": "Anglo American",
+   "share": 0.5
+  },
+  {
+   "name": "London Stock Exchange Group",
+   "share": 0.5,
+   "aliases": [
+    "LSEG"
+   ]
+  },
+  {
+   "name": "Centrica",
+   "share": 0.5,
+   "aliases": [
+    "British Gas"
+   ]
+  },
+  {
+   "name": "National Grid",
+   "share": 0.6
+  },
+  {
+   "name": "SSE",
+   "share": 0.4
+  },
+  {
+   "name": "Severn Trent",
+   "share": 0.4
+  },
+  {
+   "name": "United Utilities",
+   "share": 0.3
+  },
+  {
+   "name": "Sage Group",
+   "share": 0.3,
+   "aliases": [
+    "Sage"
+   ]
+  },
+  {
+   "name": "Experian",
+   "share": 0.4
+  },
+  {
+   "name": "RELX",
+   "share": 0.3
+  },
+  {
+   "name": "Compass Group",
+   "share": 0.3,
+   "aliases": [
+    "Compass"
+   ]
+  },
+  {
+   "name": "InterContinental Hotels Group",
+   "share": 0.3,
+   "aliases": [
+    "IHG"
+   ]
+  },
+  {
+   "name": "Whitbread",
+   "share": 0.3,
+   "aliases": [
+    "Premier Inn"
+   ]
+  },
+  {
+   "name": "Imperial Brands",
+   "share": 0.3
+  },
+  {
+   "name": "Haleon",
+   "share": 0.3
+  },
+  {
+   "name": "Kingfisher",
+   "share": 0.3,
+   "aliases": [
+    "B&Q"
+   ]
+  },
+  {
+   "name": "JD Sports",
+   "share": 0.5,
+   "aliases": [
+    "JD Sports Fashion",
+    "JD"
+   ]
+  },
+  {
+   "name": "Persimmon",
+   "share": 0.3
+  },
+  {
+   "name": "Taylor Wimpey",
+   "share": 0.3
+  },
+  {
+   "name": "Barratt Redrow",
+   "share": 0.25,
+   "aliases": [
+    "Barratt Developments",
+    "Barratt"
+   ]
+  },
+  {
+   "name": "Berkeley Group",
+   "share": 0.15,
+   "aliases": [
+    "Berkeley"
+   ]
+  },
+  {
+   "name": "Rightmove",
+   "share": 0.4
+  },
+  {
+   "name": "Auto Trader",
+   "share": 0.3,
+   "aliases": [
+    "Auto Trader Group"
+   ]
+  },
+  {
+   "name": "Associated British Foods",
+   "share": 0.3,
+   "aliases": [
+    "ABF",
+    "Primark"
+   ]
+  },
+  {
+   "name": "Entain",
+   "share": 0.15,
+   "aliases": [
+    "Ladbrokes"
+   ]
+  },
+  {
+   "name": "Flutter Entertainment",
+   "share": 0.2,
+   "aliases": [
+    "Flutter",
+    "Paddy Power"
+   ]
+  },
+  {
+   "name": "WPP",
+   "share": 0.15
+  },
+  {
+   "name": "Informa",
+   "share": 0.08
+  },
+  {
+   "name": "Pearson",
+   "share": 0.2
+  },
+  {
+   "name": "Smith & Nephew",
+   "share": 0.12,
+   "aliases": [
+    "Smith and Nephew"
+   ]
+  },
+  {
+   "name": "Halma",
+   "share": 0.05
+  },
+  {
+   "name": "Croda International",
+   "share": 0.05,
+   "aliases": [
+    "Croda"
+   ]
+  },
+  {
+   "name": "Antofagasta",
+   "share": 0.05
+  },
+  {
+   "name": "Ashtead Group",
+   "share": 0.05,
+   "aliases": [
+    "Ashtead",
+    "Sunbelt"
+   ]
+  },
+  {
+   "name": "Bunzl",
+   "share": 0.05
+  },
+  {
+   "name": "Spirax Group",
+   "share": 0.03,
+   "aliases": [
+    "Spirax-Sarco",
+    "Spirax Sarco"
+   ]
+  },
+  {
+   "name": "Admiral Group",
+   "share": 0.15,
+   "aliases": [
+    "Admiral"
+   ]
+  },
+  {
+   "name": "Phoenix Group",
+   "share": 0.08,
+   "aliases": [
+    "Phoenix"
+   ]
+  },
+  {
+   "name": "M&G",
+   "share": 0.08
+  },
+  {
+   "name": "Schroders",
+   "share": 0.08
+  },
+  {
+   "name": "3i Group",
+   "share": 0.05,
+   "aliases": [
+    "3i"
+   ]
+  },
+  {
+   "name": "Intertek",
+   "share": 0.04
+  },
+  {
+   "name": "Rentokil Initial",
+   "share": 0.08,
+   "aliases": [
+    "Rentokil"
+   ]
+  },
+  {
+   "name": "Beazley",
+   "share": 0.03
+  },
+  {
+   "name": "Airtel Africa",
+   "share": 0.03
+  },
+  {
+   "name": "Coca-Cola HBC",
+   "share": 0.1,
+   "aliases": [
+    "Coca Cola HBC"
+   ]
+  },
+  {
+   "name": "Melrose Industries",
+   "share": 0.03,
+   "aliases": [
+    "Melrose"
+   ]
+  },
+  {
+   "name": "Mondi",
+   "share": 0.03
+  },
+  {
+   "name": "DCC",
+   "share": 0.02
+  },
+  {
+   "name": "Frasers Group",
+   "share": 0.2,
+   "aliases": [
+    "Sports Direct",
+    "Frasers"
+   ]
+  },
+  {
+   "name": "Games Workshop",
+   "share": 0.2
+  },
+  {
+   "name": "Howden Joinery",
+   "share": 0.05,
+   "aliases": [
+    "Howdens"
+   ]
+  },
+  {
+   "name": "Land Securities",
+   "share": 0.05,
+   "aliases": [
+    "Landsec"
+   ]
+  },
+  {
+   "name": "Segro",
+   "share": 0.04,
+   "aliases": [
+    "SEGRO"
+   ]
+  },
+  {
+   "name": "British Land",
+   "share": 0.05
+  },
+  {
+   "name": "Unite Group",
+   "share": 0.04,
+   "aliases": [
+    "Unite Students"
+   ]
+  },
+  {
+   "name": "Weir Group",
+   "share": 0.03,
+   "aliases": [
+    "Weir"
+   ]
+  },
+  {
+   "name": "Smiths Group",
+   "share": 0.03
+  }
+ ]
+}

@@ -1,0 +1,357 @@
+{
+ "id": "economist",
+ "prompt": "Name an economist",
+ "topic": "Economics",
+ "difficulty": "medium",
+ "source": "ai-estimated",
+ "method": "Shares are AI-estimated (by Claude) percentages of players who would give each answer first, judged from how famous the answer is, how directly it fits the prompt, and how large the answer pool is. Rarity = 40 × log10(100 ÷ share), capped at 100. They are estimates, not measured survey data.",
+ "answers": [
+  {
+   "name": "John Maynard Keynes",
+   "share": 22.0,
+   "aliases": [
+    "Keynes"
+   ]
+  },
+  {
+   "name": "Adam Smith",
+   "share": 22.0,
+   "aliases": [
+    "Smith"
+   ]
+  },
+  {
+   "name": "Karl Marx",
+   "share": 10.0,
+   "aliases": [
+    "Marx"
+   ]
+  },
+  {
+   "name": "Milton Friedman",
+   "share": 9.0,
+   "aliases": [
+    "Friedman"
+   ]
+  },
+  {
+   "name": "Friedrich Hayek",
+   "share": 5.0,
+   "aliases": [
+    "Hayek",
+    "F A Hayek"
+   ]
+  },
+  {
+   "name": "David Ricardo",
+   "share": 3.0,
+   "aliases": [
+    "Ricardo"
+   ]
+  },
+  {
+   "name": "Thomas Piketty",
+   "share": 2.0,
+   "aliases": [
+    "Piketty"
+   ]
+  },
+  {
+   "name": "Paul Krugman",
+   "share": 2.0,
+   "aliases": [
+    "Krugman"
+   ]
+  },
+  {
+   "name": "Alfred Marshall",
+   "share": 1.5,
+   "aliases": [
+    "Marshall"
+   ]
+  },
+  {
+   "name": "Thomas Malthus",
+   "share": 1.5,
+   "aliases": [
+    "Malthus"
+   ]
+  },
+  {
+   "name": "Joseph Stiglitz",
+   "share": 1.2,
+   "aliases": [
+    "Stiglitz"
+   ]
+  },
+  {
+   "name": "Joseph Schumpeter",
+   "share": 1.2,
+   "aliases": [
+    "Schumpeter"
+   ]
+  },
+  {
+   "name": "Ben Bernanke",
+   "share": 1.0,
+   "aliases": [
+    "Bernanke"
+   ]
+  },
+  {
+   "name": "Alan Greenspan",
+   "share": 1.0,
+   "aliases": [
+    "Greenspan"
+   ]
+  },
+  {
+   "name": "John Stuart Mill",
+   "share": 1.0,
+   "aliases": [
+    "J S Mill",
+    "Mill"
+   ]
+  },
+  {
+   "name": "Amartya Sen",
+   "share": 0.8,
+   "aliases": [
+    "Sen"
+   ]
+  },
+  {
+   "name": "Ludwig von Mises",
+   "share": 0.7,
+   "aliases": [
+    "Mises",
+    "von Mises"
+   ]
+  },
+  {
+   "name": "Paul Samuelson",
+   "share": 0.7,
+   "aliases": [
+    "Samuelson"
+   ]
+  },
+  {
+   "name": "Arthur Laffer",
+   "share": 0.6,
+   "aliases": [
+    "Laffer"
+   ]
+  },
+  {
+   "name": "Daniel Kahneman",
+   "share": 0.6,
+   "aliases": [
+    "Kahneman"
+   ]
+  },
+  {
+   "name": "Richard Thaler",
+   "share": 0.6,
+   "aliases": [
+    "Thaler"
+   ]
+  },
+  {
+   "name": "Vilfredo Pareto",
+   "share": 0.5,
+   "aliases": [
+    "Pareto"
+   ]
+  },
+  {
+   "name": "William Phillips",
+   "share": 0.4,
+   "aliases": [
+    "A W Phillips",
+    "Phillips",
+    "Bill Phillips"
+   ]
+  },
+  {
+   "name": "Ronald Coase",
+   "share": 0.4,
+   "aliases": [
+    "Coase"
+   ]
+  },
+  {
+   "name": "Arthur Pigou",
+   "share": 0.4,
+   "aliases": [
+    "Pigou",
+    "A C Pigou"
+   ]
+  },
+  {
+   "name": "Kenneth Arrow",
+   "share": 0.3,
+   "aliases": [
+    "Arrow"
+   ]
+  },
+  {
+   "name": "John Nash",
+   "share": 0.4,
+   "aliases": [
+    "Nash"
+   ]
+  },
+  {
+   "name": "Robert Solow",
+   "share": 0.3,
+   "aliases": [
+    "Solow"
+   ]
+  },
+  {
+   "name": "Thorstein Veblen",
+   "share": 0.3,
+   "aliases": [
+    "Veblen"
+   ]
+  },
+  {
+   "name": "Irving Fisher",
+   "share": 0.25,
+   "aliases": [
+    "Fisher"
+   ]
+  },
+  {
+   "name": "Mariana Mazzucato",
+   "share": 0.3,
+   "aliases": [
+    "Mazzucato"
+   ]
+  },
+  {
+   "name": "Kate Raworth",
+   "share": 0.3,
+   "aliases": [
+    "Raworth"
+   ]
+  },
+  {
+   "name": "Elinor Ostrom",
+   "share": 0.25,
+   "aliases": [
+    "Ostrom"
+   ]
+  },
+  {
+   "name": "Gary Becker",
+   "share": 0.2,
+   "aliases": [
+    "Becker"
+   ]
+  },
+  {
+   "name": "Jeffrey Sachs",
+   "share": 0.3,
+   "aliases": [
+    "Sachs"
+   ]
+  },
+  {
+   "name": "Esther Duflo",
+   "share": 0.2,
+   "aliases": [
+    "Duflo"
+   ]
+  },
+  {
+   "name": "Hyman Minsky",
+   "share": 0.2,
+   "aliases": [
+    "Minsky"
+   ]
+  },
+  {
+   "name": "Joan Robinson",
+   "share": 0.2
+  },
+  {
+   "name": "James Buchanan",
+   "share": 0.15
+  },
+  {
+   "name": "Leon Walras",
+   "share": 0.12,
+   "aliases": [
+    "Léon Walras",
+    "Walras"
+   ]
+  },
+  {
+   "name": "Francois Quesnay",
+   "share": 0.08,
+   "aliases": [
+    "François Quesnay",
+    "Quesnay"
+   ]
+  },
+  {
+   "name": "Nicholas Kaldor",
+   "share": 0.1,
+   "aliases": [
+    "Kaldor"
+   ]
+  },
+  {
+   "name": "Ha-Joon Chang",
+   "share": 0.2,
+   "aliases": [
+    "Ha Joon Chang"
+   ]
+  },
+  {
+   "name": "Janet Yellen",
+   "share": 0.4,
+   "aliases": [
+    "Yellen"
+   ]
+  },
+  {
+   "name": "Mark Carney",
+   "share": 0.4,
+   "aliases": [
+    "Carney"
+   ]
+  },
+  {
+   "name": "Andrew Bailey",
+   "share": 0.2
+  },
+  {
+   "name": "Jean-Baptiste Say",
+   "share": 0.15,
+   "aliases": [
+    "Say",
+    "Jean Baptiste Say"
+   ]
+  },
+  {
+   "name": "Arthur Okun",
+   "share": 0.1,
+   "aliases": [
+    "Okun"
+   ]
+  },
+  {
+   "name": "Robert Lucas",
+   "share": 0.1
+  },
+  {
+   "name": "Eugene Fama",
+   "share": 0.1,
+   "aliases": [
+    "Fama"
+   ]
+  }
+ ]
+}

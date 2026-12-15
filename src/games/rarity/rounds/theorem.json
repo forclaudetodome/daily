@@ -1,0 +1,371 @@
+{
+ "id": "theorem",
+ "prompt": "Name a mathematical theorem",
+ "topic": "Mathematics",
+ "difficulty": "hard",
+ "source": "ai-estimated",
+ "method": "Shares are AI-estimated (by Claude) percentages of players who would give each answer first, judged from how famous the answer is, how directly it fits the prompt, and how large the answer pool is. Rarity = 40 × log10(100 ÷ share), capped at 100. They are estimates, not measured survey data.",
+ "answers": [
+  {
+   "name": "Pythagoras' theorem",
+   "share": 40.0,
+   "aliases": [
+    "Pythagorean theorem",
+    "Pythagoras"
+   ]
+  },
+  {
+   "name": "Fermat's Last Theorem",
+   "share": 9.0,
+   "aliases": [
+    "Fermat's last"
+   ]
+  },
+  {
+   "name": "Fundamental theorem of calculus",
+   "share": 5.0,
+   "aliases": [
+    "FTC"
+   ]
+  },
+  {
+   "name": "Binomial theorem",
+   "share": 4.0,
+   "aliases": [
+    "Binomial"
+   ]
+  },
+  {
+   "name": "Bayes' theorem",
+   "share": 5.0,
+   "aliases": [
+    "Bayes theorem",
+    "Bayes"
+   ]
+  },
+  {
+   "name": "Central limit theorem",
+   "share": 3.0,
+   "aliases": [
+    "CLT"
+   ]
+  },
+  {
+   "name": "Gödel's incompleteness theorems",
+   "share": 2.5,
+   "aliases": [
+    "Godel's incompleteness theorem",
+    "Incompleteness theorem",
+    "Gödel's incompleteness theorem"
+   ]
+  },
+  {
+   "name": "Fundamental theorem of arithmetic",
+   "share": 2.0
+  },
+  {
+   "name": "Four colour theorem",
+   "share": 2.0,
+   "aliases": [
+    "Four color theorem"
+   ]
+  },
+  {
+   "name": "Mean value theorem",
+   "share": 2.0,
+   "aliases": [
+    "MVT"
+   ]
+  },
+  {
+   "name": "Intermediate value theorem",
+   "share": 1.5,
+   "aliases": [
+    "IVT"
+   ]
+  },
+  {
+   "name": "Euler's formula",
+   "share": 1.5,
+   "aliases": [
+    "Euler's theorem",
+    "Euler's identity"
+   ]
+  },
+  {
+   "name": "Fermat's little theorem",
+   "share": 1.0
+  },
+  {
+   "name": "Fundamental theorem of algebra",
+   "share": 1.0
+  },
+  {
+   "name": "Remainder theorem",
+   "share": 1.0,
+   "aliases": [
+    "Factor theorem"
+   ]
+  },
+  {
+   "name": "Thales' theorem",
+   "share": 0.8,
+   "aliases": [
+    "Thales theorem"
+   ]
+  },
+  {
+   "name": "Stokes' theorem",
+   "share": 0.8,
+   "aliases": [
+    "Stokes theorem"
+   ]
+  },
+  {
+   "name": "Green's theorem",
+   "share": 0.6,
+   "aliases": [
+    "Greens theorem"
+   ]
+  },
+  {
+   "name": "Divergence theorem",
+   "share": 0.5,
+   "aliases": [
+    "Gauss's theorem",
+    "Gauss theorem"
+   ]
+  },
+  {
+   "name": "Taylor's theorem",
+   "share": 0.8,
+   "aliases": [
+    "Taylor's theorem"
+   ]
+  },
+  {
+   "name": "L'Hôpital's rule",
+   "share": 0.6,
+   "aliases": [
+    "L'Hopital's rule",
+    "L'Hospital's rule"
+   ]
+  },
+  {
+   "name": "Rolle's theorem",
+   "share": 0.5,
+   "aliases": [
+    "Rolles theorem"
+   ]
+  },
+  {
+   "name": "Pick's theorem",
+   "share": 0.3,
+   "aliases": [
+    "Picks theorem"
+   ]
+  },
+  {
+   "name": "Wilson's theorem",
+   "share": 0.3
+  },
+  {
+   "name": "Chinese remainder theorem",
+   "share": 0.5,
+   "aliases": [
+    "CRT"
+   ]
+  },
+  {
+   "name": "Lagrange's theorem",
+   "share": 0.4
+  },
+  {
+   "name": "Cauchy's integral theorem",
+   "share": 0.3,
+   "aliases": [
+    "Cauchy's theorem"
+   ]
+  },
+  {
+   "name": "Noether's theorem",
+   "share": 0.3,
+   "aliases": [
+    "Noethers theorem"
+   ]
+  },
+  {
+   "name": "Brouwer fixed-point theorem",
+   "share": 0.3,
+   "aliases": [
+    "Brouwer's fixed point theorem",
+    "Brouwer fixed point theorem"
+   ]
+  },
+  {
+   "name": "Banach fixed-point theorem",
+   "share": 0.15,
+   "aliases": [
+    "Contraction mapping theorem"
+   ]
+  },
+  {
+   "name": "Hairy ball theorem",
+   "share": 0.3
+  },
+  {
+   "name": "Ham sandwich theorem",
+   "share": 0.15
+  },
+  {
+   "name": "Pigeonhole principle",
+   "share": 0.6
+  },
+  {
+   "name": "Prime number theorem",
+   "share": 0.5
+  },
+  {
+   "name": "Bolzano-Weierstrass theorem",
+   "share": 0.2,
+   "aliases": [
+    "Bolzano Weierstrass"
+   ]
+  },
+  {
+   "name": "Heine-Borel theorem",
+   "share": 0.12,
+   "aliases": [
+    "Heine Borel"
+   ]
+  },
+  {
+   "name": "Arrow's impossibility theorem",
+   "share": 0.3,
+   "aliases": [
+    "Arrow's theorem"
+   ]
+  },
+  {
+   "name": "Nash equilibrium existence theorem",
+   "share": 0.05,
+   "aliases": [
+    "Nash's theorem"
+   ]
+  },
+  {
+   "name": "Ptolemy's theorem",
+   "share": 0.2
+  },
+  {
+   "name": "Ceva's theorem",
+   "share": 0.1,
+   "aliases": [
+    "Cevas theorem"
+   ]
+  },
+  {
+   "name": "Menelaus' theorem",
+   "share": 0.08,
+   "aliases": [
+    "Menelaus theorem"
+   ]
+  },
+  {
+   "name": "Apollonius' theorem",
+   "share": 0.08,
+   "aliases": [
+    "Apollonius theorem"
+   ]
+  },
+  {
+   "name": "Sylow theorems",
+   "share": 0.12,
+   "aliases": [
+    "Sylow's theorem"
+   ]
+  },
+  {
+   "name": "Cayley-Hamilton theorem",
+   "share": 0.2,
+   "aliases": [
+    "Cayley Hamilton"
+   ]
+  },
+  {
+   "name": "Rank-nullity theorem",
+   "share": 0.2,
+   "aliases": [
+    "Rank nullity"
+   ]
+  },
+  {
+   "name": "Spectral theorem",
+   "share": 0.15
+  },
+  {
+   "name": "Riemann mapping theorem",
+   "share": 0.1
+  },
+  {
+   "name": "Residue theorem",
+   "share": 0.12
+  },
+  {
+   "name": "Law of large numbers",
+   "share": 0.6
+  },
+  {
+   "name": "De Moivre's theorem",
+   "share": 0.4,
+   "aliases": [
+    "De Moivres theorem"
+   ]
+  },
+  {
+   "name": "Inscribed angle theorem",
+   "share": 0.15
+  },
+  {
+   "name": "Squeeze theorem",
+   "share": 0.4,
+   "aliases": [
+    "Sandwich theorem"
+   ]
+  },
+  {
+   "name": "Extreme value theorem",
+   "share": 0.3
+  },
+  {
+   "name": "Poincaré conjecture",
+   "share": 0.2,
+   "aliases": [
+    "Poincare conjecture",
+    "Poincaré theorem"
+   ]
+  },
+  {
+   "name": "Coase theorem",
+   "share": 0.1
+  },
+  {
+   "name": "Stone-Weierstrass theorem",
+   "share": 0.05
+  },
+  {
+   "name": "Hahn-Banach theorem",
+   "share": 0.05,
+   "aliases": [
+    "Hahn Banach"
+   ]
+  },
+  {
+   "name": "Fubini's theorem",
+   "share": 0.1,
+   "aliases": [
+    "Fubini"
+   ]
+  }
+ ]
+}

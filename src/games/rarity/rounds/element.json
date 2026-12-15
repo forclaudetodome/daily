@@ -1,0 +1,491 @@
+{
+ "id": "element",
+ "prompt": "Name a chemical element",
+ "topic": "Chemistry",
+ "difficulty": "easy",
+ "source": "ai-estimated",
+ "method": "Shares are AI-estimated (by Claude) percentages of players who would give each answer first, judged from how famous the answer is, how directly it fits the prompt, and how large the answer pool is. Rarity = 40 × log10(100 ÷ share), capped at 100. They are estimates, not measured survey data.",
+ "answers": [
+  {
+   "name": "Oxygen",
+   "share": 16.0
+  },
+  {
+   "name": "Hydrogen",
+   "share": 14.0
+  },
+  {
+   "name": "Carbon",
+   "share": 10.0
+  },
+  {
+   "name": "Gold",
+   "share": 7.0
+  },
+  {
+   "name": "Iron",
+   "share": 6.0
+  },
+  {
+   "name": "Nitrogen",
+   "share": 5.0
+  },
+  {
+   "name": "Helium",
+   "share": 5.0
+  },
+  {
+   "name": "Silver",
+   "share": 3.0
+  },
+  {
+   "name": "Sodium",
+   "share": 3.0
+  },
+  {
+   "name": "Copper",
+   "share": 2.5
+  },
+  {
+   "name": "Calcium",
+   "share": 2.0
+  },
+  {
+   "name": "Lead",
+   "share": 2.0
+  },
+  {
+   "name": "Uranium",
+   "share": 1.5
+  },
+  {
+   "name": "Neon",
+   "share": 1.5
+  },
+  {
+   "name": "Chlorine",
+   "share": 1.5
+  },
+  {
+   "name": "Potassium",
+   "share": 1.2
+  },
+  {
+   "name": "Magnesium",
+   "share": 1.0
+  },
+  {
+   "name": "Aluminium",
+   "share": 1.0,
+   "aliases": [
+    "Aluminum"
+   ]
+  },
+  {
+   "name": "Zinc",
+   "share": 1.0
+  },
+  {
+   "name": "Mercury",
+   "share": 1.0
+  },
+  {
+   "name": "Platinum",
+   "share": 1.0
+  },
+  {
+   "name": "Lithium",
+   "share": 1.0
+  },
+  {
+   "name": "Sulfur",
+   "share": 0.8,
+   "aliases": [
+    "Sulphur"
+   ]
+  },
+  {
+   "name": "Plutonium",
+   "share": 0.7
+  },
+  {
+   "name": "Titanium",
+   "share": 0.7
+  },
+  {
+   "name": "Silicon",
+   "share": 0.6
+  },
+  {
+   "name": "Fluorine",
+   "share": 0.5
+  },
+  {
+   "name": "Phosphorus",
+   "share": 0.5
+  },
+  {
+   "name": "Argon",
+   "share": 0.4
+  },
+  {
+   "name": "Nickel",
+   "share": 0.4
+  },
+  {
+   "name": "Tin",
+   "share": 0.4
+  },
+  {
+   "name": "Iodine",
+   "share": 0.4
+  },
+  {
+   "name": "Radium",
+   "share": 0.3
+  },
+  {
+   "name": "Cobalt",
+   "share": 0.3
+  },
+  {
+   "name": "Tungsten",
+   "share": 0.3
+  },
+  {
+   "name": "Krypton",
+   "share": 0.3
+  },
+  {
+   "name": "Chromium",
+   "share": 0.2
+  },
+  {
+   "name": "Boron",
+   "share": 0.2
+  },
+  {
+   "name": "Bromine",
+   "share": 0.2
+  },
+  {
+   "name": "Xenon",
+   "share": 0.2
+  },
+  {
+   "name": "Radon",
+   "share": 0.2
+  },
+  {
+   "name": "Manganese",
+   "share": 0.2
+  },
+  {
+   "name": "Beryllium",
+   "share": 0.15
+  },
+  {
+   "name": "Arsenic",
+   "share": 0.2
+  },
+  {
+   "name": "Cadmium",
+   "share": 0.1
+  },
+  {
+   "name": "Caesium",
+   "share": 0.1,
+   "aliases": [
+    "Cesium"
+   ]
+  },
+  {
+   "name": "Polonium",
+   "share": 0.1
+  },
+  {
+   "name": "Barium",
+   "share": 0.1
+  },
+  {
+   "name": "Strontium",
+   "share": 0.1
+  },
+  {
+   "name": "Lanthanum",
+   "share": 0.03
+  },
+  {
+   "name": "Cerium",
+   "share": 0.03
+  },
+  {
+   "name": "Praseodymium",
+   "share": 0.02
+  },
+  {
+   "name": "Neodymium",
+   "share": 0.05
+  },
+  {
+   "name": "Promethium",
+   "share": 0.02
+  },
+  {
+   "name": "Samarium",
+   "share": 0.02
+  },
+  {
+   "name": "Europium",
+   "share": 0.03
+  },
+  {
+   "name": "Gadolinium",
+   "share": 0.02
+  },
+  {
+   "name": "Terbium",
+   "share": 0.02
+  },
+  {
+   "name": "Dysprosium",
+   "share": 0.02
+  },
+  {
+   "name": "Holmium",
+   "share": 0.02
+  },
+  {
+   "name": "Erbium",
+   "share": 0.02
+  },
+  {
+   "name": "Thulium",
+   "share": 0.01
+  },
+  {
+   "name": "Ytterbium",
+   "share": 0.02
+  },
+  {
+   "name": "Lutetium",
+   "share": 0.01
+  },
+  {
+   "name": "Hafnium",
+   "share": 0.02
+  },
+  {
+   "name": "Tantalum",
+   "share": 0.03
+  },
+  {
+   "name": "Rhenium",
+   "share": 0.02
+  },
+  {
+   "name": "Osmium",
+   "share": 0.04
+  },
+  {
+   "name": "Iridium",
+   "share": 0.05
+  },
+  {
+   "name": "Thallium",
+   "share": 0.03
+  },
+  {
+   "name": "Bismuth",
+   "share": 0.05
+  },
+  {
+   "name": "Astatine",
+   "share": 0.03
+  },
+  {
+   "name": "Francium",
+   "share": 0.04
+  },
+  {
+   "name": "Actinium",
+   "share": 0.02
+  },
+  {
+   "name": "Thorium",
+   "share": 0.05
+  },
+  {
+   "name": "Protactinium",
+   "share": 0.01
+  },
+  {
+   "name": "Neptunium",
+   "share": 0.03
+  },
+  {
+   "name": "Americium",
+   "share": 0.03
+  },
+  {
+   "name": "Curium",
+   "share": 0.02
+  },
+  {
+   "name": "Berkelium",
+   "share": 0.01
+  },
+  {
+   "name": "Californium",
+   "share": 0.02
+  },
+  {
+   "name": "Einsteinium",
+   "share": 0.03
+  },
+  {
+   "name": "Fermium",
+   "share": 0.02
+  },
+  {
+   "name": "Mendelevium",
+   "share": 0.02
+  },
+  {
+   "name": "Nobelium",
+   "share": 0.02
+  },
+  {
+   "name": "Lawrencium",
+   "share": 0.01
+  },
+  {
+   "name": "Rutherfordium",
+   "share": 0.01
+  },
+  {
+   "name": "Dubnium",
+   "share": 0.01
+  },
+  {
+   "name": "Seaborgium",
+   "share": 0.01
+  },
+  {
+   "name": "Bohrium",
+   "share": 0.01
+  },
+  {
+   "name": "Hassium",
+   "share": 0.01
+  },
+  {
+   "name": "Meitnerium",
+   "share": 0.01
+  },
+  {
+   "name": "Darmstadtium",
+   "share": 0.01
+  },
+  {
+   "name": "Roentgenium",
+   "share": 0.01
+  },
+  {
+   "name": "Copernicium",
+   "share": 0.01
+  },
+  {
+   "name": "Nihonium",
+   "share": 0.01
+  },
+  {
+   "name": "Flerovium",
+   "share": 0.01
+  },
+  {
+   "name": "Moscovium",
+   "share": 0.01
+  },
+  {
+   "name": "Livermorium",
+   "share": 0.01
+  },
+  {
+   "name": "Tennessine",
+   "share": 0.01
+  },
+  {
+   "name": "Oganesson",
+   "share": 0.01
+  },
+  {
+   "name": "Scandium",
+   "share": 0.02
+  },
+  {
+   "name": "Vanadium",
+   "share": 0.04
+  },
+  {
+   "name": "Gallium",
+   "share": 0.04
+  },
+  {
+   "name": "Germanium",
+   "share": 0.04
+  },
+  {
+   "name": "Selenium",
+   "share": 0.05
+  },
+  {
+   "name": "Rubidium",
+   "share": 0.03
+  },
+  {
+   "name": "Yttrium",
+   "share": 0.02
+  },
+  {
+   "name": "Zirconium",
+   "share": 0.04
+  },
+  {
+   "name": "Niobium",
+   "share": 0.02
+  },
+  {
+   "name": "Molybdenum",
+   "share": 0.03
+  },
+  {
+   "name": "Technetium",
+   "share": 0.02
+  },
+  {
+   "name": "Ruthenium",
+   "share": 0.02
+  },
+  {
+   "name": "Rhodium",
+   "share": 0.03
+  },
+  {
+   "name": "Palladium",
+   "share": 0.05
+  },
+  {
+   "name": "Indium",
+   "share": 0.02
+  },
+  {
+   "name": "Antimony",
+   "share": 0.04
+  },
+  {
+   "name": "Tellurium",
+   "share": 0.02
+  }
+ ]
+}

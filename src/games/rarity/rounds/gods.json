@@ -1,0 +1,269 @@
+{
+ "id": "gods",
+ "prompt": "Name a Greek or Roman god or goddess",
+ "topic": "Classical mythology",
+ "difficulty": "easy",
+ "source": "ai-estimated",
+ "method": "Shares are AI-estimated (by Claude) percentages of players who would give each answer first, judged from how famous the answer is, how directly it fits the prompt, and how large the answer pool is. Rarity = 40 × log10(100 ÷ share), capped at 100. They are estimates, not measured survey data.",
+ "answers": [
+  {
+   "name": "Zeus",
+   "share": 22.0
+  },
+  {
+   "name": "Poseidon",
+   "share": 8.0
+  },
+  {
+   "name": "Hades",
+   "share": 7.0
+  },
+  {
+   "name": "Athena",
+   "share": 7.0,
+   "aliases": [
+    "Athene"
+   ]
+  },
+  {
+   "name": "Aphrodite",
+   "share": 6.0
+  },
+  {
+   "name": "Apollo",
+   "share": 5.0
+  },
+  {
+   "name": "Ares",
+   "share": 4.0
+  },
+  {
+   "name": "Hermes",
+   "share": 4.0
+  },
+  {
+   "name": "Jupiter",
+   "share": 4.0
+  },
+  {
+   "name": "Mars",
+   "share": 2.5
+  },
+  {
+   "name": "Venus",
+   "share": 2.5
+  },
+  {
+   "name": "Neptune",
+   "share": 2.0
+  },
+  {
+   "name": "Artemis",
+   "share": 2.0
+  },
+  {
+   "name": "Hera",
+   "share": 2.5
+  },
+  {
+   "name": "Dionysus",
+   "share": 1.5,
+   "aliases": [
+    "Dionysos"
+   ]
+  },
+  {
+   "name": "Mercury",
+   "share": 1.2
+  },
+  {
+   "name": "Hephaestus",
+   "share": 1.0,
+   "aliases": [
+    "Hephaistos"
+   ]
+  },
+  {
+   "name": "Demeter",
+   "share": 1.0
+  },
+  {
+   "name": "Persephone",
+   "share": 1.0
+  },
+  {
+   "name": "Pluto",
+   "share": 0.8
+  },
+  {
+   "name": "Juno",
+   "share": 0.5
+  },
+  {
+   "name": "Minerva",
+   "share": 0.5
+  },
+  {
+   "name": "Diana",
+   "share": 0.5
+  },
+  {
+   "name": "Cupid",
+   "share": 0.6
+  },
+  {
+   "name": "Eros",
+   "share": 0.6
+  },
+  {
+   "name": "Bacchus",
+   "share": 0.4
+  },
+  {
+   "name": "Vulcan",
+   "share": 0.4
+  },
+  {
+   "name": "Saturn",
+   "share": 0.3
+  },
+  {
+   "name": "Cronus",
+   "share": 0.6,
+   "aliases": [
+    "Kronos"
+   ]
+  },
+  {
+   "name": "Gaia",
+   "share": 0.5,
+   "aliases": [
+    "Gaea"
+   ]
+  },
+  {
+   "name": "Uranus",
+   "share": 0.3,
+   "aliases": [
+    "Ouranos"
+   ]
+  },
+  {
+   "name": "Hestia",
+   "share": 0.4
+  },
+  {
+   "name": "Vesta",
+   "share": 0.15
+  },
+  {
+   "name": "Ceres",
+   "share": 0.15
+  },
+  {
+   "name": "Janus",
+   "share": 0.3
+  },
+  {
+   "name": "Nike",
+   "share": 0.4
+  },
+  {
+   "name": "Nemesis",
+   "share": 0.2
+  },
+  {
+   "name": "Helios",
+   "share": 0.3
+  },
+  {
+   "name": "Selene",
+   "share": 0.15
+  },
+  {
+   "name": "Eos",
+   "share": 0.1
+  },
+  {
+   "name": "Hecate",
+   "share": 0.2,
+   "aliases": [
+    "Hekate"
+   ]
+  },
+  {
+   "name": "Pan",
+   "share": 0.4
+  },
+  {
+   "name": "Morpheus",
+   "share": 0.2
+  },
+  {
+   "name": "Hypnos",
+   "share": 0.1
+  },
+  {
+   "name": "Thanatos",
+   "share": 0.15
+  },
+  {
+   "name": "Iris",
+   "share": 0.1
+  },
+  {
+   "name": "Tyche",
+   "share": 0.05,
+   "aliases": [
+    "Fortuna"
+   ]
+  },
+  {
+   "name": "Asclepius",
+   "share": 0.08,
+   "aliases": [
+    "Asklepios"
+   ]
+  },
+  {
+   "name": "Hebe",
+   "share": 0.05
+  },
+  {
+   "name": "Rhea",
+   "share": 0.1
+  },
+  {
+   "name": "Proserpina",
+   "share": 0.05
+  },
+  {
+   "name": "Faunus",
+   "share": 0.04
+  },
+  {
+   "name": "Quirinus",
+   "share": 0.02
+  },
+  {
+   "name": "Bellona",
+   "share": 0.02
+  },
+  {
+   "name": "Aurora",
+   "share": 0.08
+  },
+  {
+   "name": "Sol",
+   "share": 0.05
+  },
+  {
+   "name": "Luna",
+   "share": 0.05
+  },
+  {
+   "name": "Terminus",
+   "share": 0.02
+  }
+ ]
+}

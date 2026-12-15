@@ -1,0 +1,210 @@
+{
+ "id": "usstate",
+ "prompt": "Name a US state",
+ "topic": "US geography",
+ "difficulty": "easy",
+ "source": "ai-estimated",
+ "method": "Shares are AI-estimated (by Claude) percentages of players who would give each answer first, judged from how famous the answer is, how directly it fits the prompt, and how large the answer pool is. Rarity = 40 × log10(100 ÷ share), capped at 100. They are estimates, not measured survey data.",
+ "answers": [
+  {
+   "name": "California",
+   "share": 18.0
+  },
+  {
+   "name": "Texas",
+   "share": 16.0
+  },
+  {
+   "name": "Florida",
+   "share": 10.0
+  },
+  {
+   "name": "New York",
+   "share": 10.0
+  },
+  {
+   "name": "Alaska",
+   "share": 3.0
+  },
+  {
+   "name": "Hawaii",
+   "share": 3.0
+  },
+  {
+   "name": "Washington",
+   "share": 2.5
+  },
+  {
+   "name": "Nevada",
+   "share": 2.0
+  },
+  {
+   "name": "Arizona",
+   "share": 2.0
+  },
+  {
+   "name": "Ohio",
+   "share": 2.0
+  },
+  {
+   "name": "Illinois",
+   "share": 1.5
+  },
+  {
+   "name": "Colorado",
+   "share": 1.5
+  },
+  {
+   "name": "Georgia",
+   "share": 1.2
+  },
+  {
+   "name": "Michigan",
+   "share": 1.2
+  },
+  {
+   "name": "Massachusetts",
+   "share": 1.0
+  },
+  {
+   "name": "Louisiana",
+   "share": 1.0
+  },
+  {
+   "name": "Pennsylvania",
+   "share": 1.0
+  },
+  {
+   "name": "Virginia",
+   "share": 0.8
+  },
+  {
+   "name": "Oregon",
+   "share": 0.8
+  },
+  {
+   "name": "Utah",
+   "share": 0.7
+  },
+  {
+   "name": "Tennessee",
+   "share": 0.8
+  },
+  {
+   "name": "New Jersey",
+   "share": 0.8
+  },
+  {
+   "name": "North Carolina",
+   "share": 0.6
+  },
+  {
+   "name": "Kentucky",
+   "share": 0.6
+  },
+  {
+   "name": "Alabama",
+   "share": 0.6
+  },
+  {
+   "name": "Kansas",
+   "share": 0.5
+  },
+  {
+   "name": "Montana",
+   "share": 0.5
+  },
+  {
+   "name": "Wisconsin",
+   "share": 0.4
+  },
+  {
+   "name": "Minnesota",
+   "share": 0.4
+  },
+  {
+   "name": "Missouri",
+   "share": 0.4
+  },
+  {
+   "name": "Oklahoma",
+   "share": 0.4
+  },
+  {
+   "name": "Indiana",
+   "share": 0.4
+  },
+  {
+   "name": "Mississippi",
+   "share": 0.4
+  },
+  {
+   "name": "Maine",
+   "share": 0.4
+  },
+  {
+   "name": "Iowa",
+   "share": 0.3
+  },
+  {
+   "name": "Idaho",
+   "share": 0.3
+  },
+  {
+   "name": "Connecticut",
+   "share": 0.3
+  },
+  {
+   "name": "Maryland",
+   "share": 0.3
+  },
+  {
+   "name": "South Carolina",
+   "share": 0.3
+  },
+  {
+   "name": "Vermont",
+   "share": 0.3
+  },
+  {
+   "name": "Wyoming",
+   "share": 0.25
+  },
+  {
+   "name": "Arkansas",
+   "share": 0.25
+  },
+  {
+   "name": "New Mexico",
+   "share": 0.3
+  },
+  {
+   "name": "New Hampshire",
+   "share": 0.2
+  },
+  {
+   "name": "Nebraska",
+   "share": 0.2
+  },
+  {
+   "name": "West Virginia",
+   "share": 0.15
+  },
+  {
+   "name": "Rhode Island",
+   "share": 0.15
+  },
+  {
+   "name": "Delaware",
+   "share": 0.15
+  },
+  {
+   "name": "South Dakota",
+   "share": 0.1
+  },
+  {
+   "name": "North Dakota",
+   "share": 0.1
+  }
+ ]
+}

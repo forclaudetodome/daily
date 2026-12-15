@@ -1,0 +1,230 @@
+{
+ "id": "solarsystem",
+ "prompt": "Name a planet, dwarf planet or moon in our Solar System",
+ "topic": "Astronomy",
+ "difficulty": "medium",
+ "source": "ai-estimated",
+ "method": "Shares are AI-estimated (by Claude) percentages of players who would give each answer first, judged from how famous the answer is, how directly it fits the prompt, and how large the answer pool is. Rarity = 40 × log10(100 ÷ share), capped at 100. They are estimates, not measured survey data.",
+ "answers": [
+  {
+   "name": "Mars",
+   "share": 16.0
+  },
+  {
+   "name": "Earth",
+   "share": 10.0
+  },
+  {
+   "name": "Jupiter",
+   "share": 10.0
+  },
+  {
+   "name": "Saturn",
+   "share": 8.0
+  },
+  {
+   "name": "The Moon",
+   "share": 6.0,
+   "aliases": [
+    "Moon",
+    "Luna"
+   ]
+  },
+  {
+   "name": "Venus",
+   "share": 6.0
+  },
+  {
+   "name": "Mercury",
+   "share": 5.0
+  },
+  {
+   "name": "Neptune",
+   "share": 4.0
+  },
+  {
+   "name": "Uranus",
+   "share": 4.0
+  },
+  {
+   "name": "Pluto",
+   "share": 6.0
+  },
+  {
+   "name": "Titan",
+   "share": 2.0
+  },
+  {
+   "name": "Europa",
+   "share": 2.0
+  },
+  {
+   "name": "Io",
+   "share": 1.2
+  },
+  {
+   "name": "Ganymede",
+   "share": 1.2
+  },
+  {
+   "name": "Callisto",
+   "share": 0.6
+  },
+  {
+   "name": "Phobos",
+   "share": 0.6
+  },
+  {
+   "name": "Deimos",
+   "share": 0.4
+  },
+  {
+   "name": "Enceladus",
+   "share": 0.6
+  },
+  {
+   "name": "Triton",
+   "share": 0.4
+  },
+  {
+   "name": "Charon",
+   "share": 0.4
+  },
+  {
+   "name": "Ceres",
+   "share": 0.5
+  },
+  {
+   "name": "Eris",
+   "share": 0.3
+  },
+  {
+   "name": "Makemake",
+   "share": 0.1
+  },
+  {
+   "name": "Haumea",
+   "share": 0.1
+  },
+  {
+   "name": "Titania",
+   "share": 0.1
+  },
+  {
+   "name": "Oberon",
+   "share": 0.1
+  },
+  {
+   "name": "Miranda",
+   "share": 0.1
+  },
+  {
+   "name": "Ariel",
+   "share": 0.06
+  },
+  {
+   "name": "Umbriel",
+   "share": 0.04
+  },
+  {
+   "name": "Mimas",
+   "share": 0.12
+  },
+  {
+   "name": "Tethys",
+   "share": 0.06
+  },
+  {
+   "name": "Dione",
+   "share": 0.06
+  },
+  {
+   "name": "Rhea",
+   "share": 0.08
+  },
+  {
+   "name": "Iapetus",
+   "share": 0.08
+  },
+  {
+   "name": "Hyperion",
+   "share": 0.06
+  },
+  {
+   "name": "Phoebe",
+   "share": 0.05
+  },
+  {
+   "name": "Amalthea",
+   "share": 0.03
+  },
+  {
+   "name": "Nereid",
+   "share": 0.02
+  },
+  {
+   "name": "Proteus",
+   "share": 0.02
+  },
+  {
+   "name": "Pan",
+   "share": 0.02
+  },
+  {
+   "name": "Atlas",
+   "share": 0.02
+  },
+  {
+   "name": "Prometheus",
+   "share": 0.03
+  },
+  {
+   "name": "Pandora",
+   "share": 0.02
+  },
+  {
+   "name": "Janus",
+   "share": 0.02
+  },
+  {
+   "name": "Epimetheus",
+   "share": 0.01
+  },
+  {
+   "name": "Nix",
+   "share": 0.02
+  },
+  {
+   "name": "Hydra",
+   "share": 0.02
+  },
+  {
+   "name": "Kerberos",
+   "share": 0.01
+  },
+  {
+   "name": "Styx",
+   "share": 0.01
+  },
+  {
+   "name": "Dysnomia",
+   "share": 0.01
+  },
+  {
+   "name": "Gonggong",
+   "share": 0.01
+  },
+  {
+   "name": "Quaoar",
+   "share": 0.01
+  },
+  {
+   "name": "Sedna",
+   "share": 0.03
+  },
+  {
+   "name": "Orcus",
+   "share": 0.01
+  }
+ ]
+}

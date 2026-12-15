@@ -1,0 +1,337 @@
+{
+ "id": "bones",
+ "prompt": "Name a bone in the human body",
+ "topic": "Human biology",
+ "difficulty": "medium",
+ "source": "ai-estimated",
+ "method": "Shares are AI-estimated (by Claude) percentages of players who would give each answer first, judged from how famous the answer is, how directly it fits the prompt, and how large the answer pool is. Rarity = 40 × log10(100 ÷ share), capped at 100. They are estimates, not measured survey data.",
+ "answers": [
+  {
+   "name": "Femur",
+   "share": 22.0,
+   "aliases": [
+    "Thigh bone"
+   ]
+  },
+  {
+   "name": "Skull",
+   "share": 10.0,
+   "aliases": [
+    "Cranium"
+   ]
+  },
+  {
+   "name": "Ribs",
+   "share": 8.0,
+   "aliases": [
+    "Rib"
+   ]
+  },
+  {
+   "name": "Tibia",
+   "share": 6.0,
+   "aliases": [
+    "Shin bone"
+   ]
+  },
+  {
+   "name": "Humerus",
+   "share": 5.0
+  },
+  {
+   "name": "Spine",
+   "share": 4.0,
+   "aliases": [
+    "Vertebrae",
+    "Vertebra",
+    "Backbone"
+   ]
+  },
+  {
+   "name": "Fibula",
+   "share": 3.0
+  },
+  {
+   "name": "Pelvis",
+   "share": 3.0,
+   "aliases": [
+    "Hip bone"
+   ]
+  },
+  {
+   "name": "Radius",
+   "share": 3.0
+  },
+  {
+   "name": "Ulna",
+   "share": 3.0
+  },
+  {
+   "name": "Clavicle",
+   "share": 3.0,
+   "aliases": [
+    "Collarbone",
+    "Collar bone"
+   ]
+  },
+  {
+   "name": "Jaw",
+   "share": 2.0,
+   "aliases": [
+    "Mandible",
+    "Jawbone"
+   ]
+  },
+  {
+   "name": "Sternum",
+   "share": 2.0,
+   "aliases": [
+    "Breastbone"
+   ]
+  },
+  {
+   "name": "Scapula",
+   "share": 2.0,
+   "aliases": [
+    "Shoulder blade"
+   ]
+  },
+  {
+   "name": "Patella",
+   "share": 2.0,
+   "aliases": [
+    "Kneecap"
+   ]
+  },
+  {
+   "name": "Coccyx",
+   "share": 1.2,
+   "aliases": [
+    "Tailbone"
+   ]
+  },
+  {
+   "name": "Stapes",
+   "share": 1.2,
+   "aliases": [
+    "Stirrup"
+   ]
+  },
+  {
+   "name": "Sacrum",
+   "share": 0.6
+  },
+  {
+   "name": "Phalanges",
+   "share": 0.8,
+   "aliases": [
+    "Phalanx",
+    "Finger bones"
+   ]
+  },
+  {
+   "name": "Metacarpals",
+   "share": 0.6,
+   "aliases": [
+    "Metacarpal"
+   ]
+  },
+  {
+   "name": "Metatarsals",
+   "share": 0.6,
+   "aliases": [
+    "Metatarsal"
+   ]
+  },
+  {
+   "name": "Carpals",
+   "share": 0.4,
+   "aliases": [
+    "Carpal"
+   ]
+  },
+  {
+   "name": "Tarsals",
+   "share": 0.4,
+   "aliases": [
+    "Tarsal"
+   ]
+  },
+  {
+   "name": "Incus",
+   "share": 0.5,
+   "aliases": [
+    "Anvil"
+   ]
+  },
+  {
+   "name": "Malleus",
+   "share": 0.5,
+   "aliases": [
+    "Hammer"
+   ]
+  },
+  {
+   "name": "Maxilla",
+   "share": 0.4
+  },
+  {
+   "name": "Hyoid",
+   "share": 0.4,
+   "aliases": [
+    "Hyoid bone"
+   ]
+  },
+  {
+   "name": "Calcaneus",
+   "share": 0.3,
+   "aliases": [
+    "Heel bone"
+   ]
+  },
+  {
+   "name": "Talus",
+   "share": 0.2,
+   "aliases": [
+    "Ankle bone"
+   ]
+  },
+  {
+   "name": "Atlas",
+   "share": 0.2
+  },
+  {
+   "name": "Axis",
+   "share": 0.15
+  },
+  {
+   "name": "Scaphoid",
+   "share": 0.2
+  },
+  {
+   "name": "Lunate",
+   "share": 0.05
+  },
+  {
+   "name": "Triquetrum",
+   "share": 0.03
+  },
+  {
+   "name": "Pisiform",
+   "share": 0.03
+  },
+  {
+   "name": "Trapezium",
+   "share": 0.03
+  },
+  {
+   "name": "Trapezoid",
+   "share": 0.03
+  },
+  {
+   "name": "Capitate",
+   "share": 0.03
+  },
+  {
+   "name": "Hamate",
+   "share": 0.03
+  },
+  {
+   "name": "Navicular",
+   "share": 0.05
+  },
+  {
+   "name": "Cuboid",
+   "share": 0.05
+  },
+  {
+   "name": "Cuneiform",
+   "share": 0.04
+  },
+  {
+   "name": "Ilium",
+   "share": 0.1
+  },
+  {
+   "name": "Ischium",
+   "share": 0.08
+  },
+  {
+   "name": "Pubis",
+   "share": 0.08
+  },
+  {
+   "name": "Occipital bone",
+   "share": 0.1,
+   "aliases": [
+    "Occipital"
+   ]
+  },
+  {
+   "name": "Parietal bone",
+   "share": 0.08,
+   "aliases": [
+    "Parietal"
+   ]
+  },
+  {
+   "name": "Frontal bone",
+   "share": 0.1,
+   "aliases": [
+    "Frontal"
+   ]
+  },
+  {
+   "name": "Temporal bone",
+   "share": 0.08,
+   "aliases": [
+    "Temporal"
+   ]
+  },
+  {
+   "name": "Sphenoid",
+   "share": 0.04
+  },
+  {
+   "name": "Ethmoid",
+   "share": 0.03
+  },
+  {
+   "name": "Zygomatic bone",
+   "share": 0.1,
+   "aliases": [
+    "Cheekbone",
+    "Zygomatic"
+   ]
+  },
+  {
+   "name": "Nasal bone",
+   "share": 0.1,
+   "aliases": [
+    "Nasal"
+   ]
+  },
+  {
+   "name": "Lacrimal bone",
+   "share": 0.03,
+   "aliases": [
+    "Lacrimal"
+   ]
+  },
+  {
+   "name": "Vomer",
+   "share": 0.03
+  },
+  {
+   "name": "Palatine bone",
+   "share": 0.02,
+   "aliases": [
+    "Palatine"
+   ]
+  },
+  {
+   "name": "Sesamoid",
+   "share": 0.03
+  }
+ ]
+}

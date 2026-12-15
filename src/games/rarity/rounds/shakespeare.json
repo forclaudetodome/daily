@@ -1,0 +1,238 @@
+{
+ "id": "shakespeare",
+ "prompt": "Name a play by William Shakespeare",
+ "topic": "English literature",
+ "difficulty": "easy",
+ "source": "ai-estimated",
+ "method": "Shares are AI-estimated (by Claude) percentages of players who would give each answer first, judged from how famous the answer is, how directly it fits the prompt, and how large the answer pool is. Rarity = 40 × log10(100 ÷ share), capped at 100. They are estimates, not measured survey data.",
+ "answers": [
+  {
+   "name": "Romeo and Juliet",
+   "share": 28.0,
+   "aliases": [
+    "Romeo & Juliet"
+   ]
+  },
+  {
+   "name": "Hamlet",
+   "share": 20.0
+  },
+  {
+   "name": "Macbeth",
+   "share": 16.0
+  },
+  {
+   "name": "Othello",
+   "share": 5.0
+  },
+  {
+   "name": "A Midsummer Night's Dream",
+   "share": 5.0,
+   "aliases": [
+    "Midsummer Night's Dream"
+   ]
+  },
+  {
+   "name": "King Lear",
+   "share": 4.0,
+   "aliases": [
+    "Lear"
+   ]
+  },
+  {
+   "name": "Julius Caesar",
+   "share": 3.0
+  },
+  {
+   "name": "The Tempest",
+   "share": 3.0,
+   "aliases": [
+    "Tempest"
+   ]
+  },
+  {
+   "name": "Much Ado About Nothing",
+   "share": 2.5,
+   "aliases": [
+    "Much Ado"
+   ]
+  },
+  {
+   "name": "Twelfth Night",
+   "share": 2.0
+  },
+  {
+   "name": "The Merchant of Venice",
+   "share": 2.0,
+   "aliases": [
+    "Merchant of Venice"
+   ]
+  },
+  {
+   "name": "The Taming of the Shrew",
+   "share": 1.5,
+   "aliases": [
+    "Taming of the Shrew"
+   ]
+  },
+  {
+   "name": "As You Like It",
+   "share": 1.0
+  },
+  {
+   "name": "Richard III",
+   "share": 1.0,
+   "aliases": [
+    "Richard the Third"
+   ]
+  },
+  {
+   "name": "Henry V",
+   "share": 0.8,
+   "aliases": [
+    "Henry the Fifth"
+   ]
+  },
+  {
+   "name": "Antony and Cleopatra",
+   "share": 0.6,
+   "aliases": [
+    "Antony & Cleopatra"
+   ]
+  },
+  {
+   "name": "The Winter's Tale",
+   "share": 0.4,
+   "aliases": [
+    "Winter's Tale"
+   ]
+  },
+  {
+   "name": "Henry IV, Part 1",
+   "share": 0.3,
+   "aliases": [
+    "Henry IV",
+    "Henry IV Part 1",
+    "Henry IV Part One"
+   ]
+  },
+  {
+   "name": "Henry IV, Part 2",
+   "share": 0.1,
+   "aliases": [
+    "Henry IV Part 2",
+    "Henry IV Part Two"
+   ]
+  },
+  {
+   "name": "The Comedy of Errors",
+   "share": 0.4,
+   "aliases": [
+    "Comedy of Errors"
+   ]
+  },
+  {
+   "name": "Coriolanus",
+   "share": 0.2
+  },
+  {
+   "name": "Titus Andronicus",
+   "share": 0.3
+  },
+  {
+   "name": "Richard II",
+   "share": 0.2,
+   "aliases": [
+    "Richard the Second"
+   ]
+  },
+  {
+   "name": "The Merry Wives of Windsor",
+   "share": 0.25,
+   "aliases": [
+    "Merry Wives of Windsor"
+   ]
+  },
+  {
+   "name": "Measure for Measure",
+   "share": 0.25
+  },
+  {
+   "name": "All's Well That Ends Well",
+   "share": 0.25
+  },
+  {
+   "name": "Love's Labour's Lost",
+   "share": 0.2,
+   "aliases": [
+    "Loves Labours Lost"
+   ]
+  },
+  {
+   "name": "The Two Gentlemen of Verona",
+   "share": 0.15,
+   "aliases": [
+    "Two Gentlemen of Verona"
+   ]
+  },
+  {
+   "name": "Troilus and Cressida",
+   "share": 0.1
+  },
+  {
+   "name": "Cymbeline",
+   "share": 0.08
+  },
+  {
+   "name": "Pericles",
+   "share": 0.06,
+   "aliases": [
+    "Pericles, Prince of Tyre"
+   ]
+  },
+  {
+   "name": "Timon of Athens",
+   "share": 0.06
+  },
+  {
+   "name": "King John",
+   "share": 0.05
+  },
+  {
+   "name": "Henry VIII",
+   "share": 0.08,
+   "aliases": [
+    "Henry the Eighth"
+   ]
+  },
+  {
+   "name": "Henry VI, Part 1",
+   "share": 0.04,
+   "aliases": [
+    "Henry VI",
+    "Henry VI Part 1"
+   ]
+  },
+  {
+   "name": "Henry VI, Part 2",
+   "share": 0.02,
+   "aliases": [
+    "Henry VI Part 2"
+   ]
+  },
+  {
+   "name": "Henry VI, Part 3",
+   "share": 0.02,
+   "aliases": [
+    "Henry VI Part 3"
+   ]
+  },
+  {
+   "name": "The Two Noble Kinsmen",
+   "share": 0.02,
+   "aliases": [
+    "Two Noble Kinsmen"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,430 @@
+{
+ "id": "ukpm",
+ "prompt": "Name a UK prime minister",
+ "topic": "British politics and history",
+ "difficulty": "medium",
+ "source": "ai-estimated",
+ "method": "Shares are AI-estimated (by Claude) percentages of players who would give each answer first, judged from how famous the answer is, how directly it fits the prompt, and how large the answer pool is. Rarity = 40 × log10(100 ÷ share), capped at 100. They are estimates, not measured survey data.",
+ "answers": [
+  {
+   "name": "Winston Churchill",
+   "share": 20.0,
+   "aliases": [
+    "Churchill"
+   ]
+  },
+  {
+   "name": "Margaret Thatcher",
+   "share": 16.0,
+   "aliases": [
+    "Thatcher"
+   ]
+  },
+  {
+   "name": "Boris Johnson",
+   "share": 12.0,
+   "aliases": [
+    "Johnson"
+   ]
+  },
+  {
+   "name": "Tony Blair",
+   "share": 10.0,
+   "aliases": [
+    "Blair"
+   ]
+  },
+  {
+   "name": "Rishi Sunak",
+   "share": 7.0,
+   "aliases": [
+    "Sunak"
+   ]
+  },
+  {
+   "name": "Theresa May",
+   "share": 5.0,
+   "aliases": [
+    "May"
+   ]
+  },
+  {
+   "name": "David Cameron",
+   "share": 5.0,
+   "aliases": [
+    "Cameron"
+   ]
+  },
+  {
+   "name": "Keir Starmer",
+   "share": 6.0,
+   "aliases": [
+    "Starmer"
+   ]
+  },
+  {
+   "name": "Liz Truss",
+   "share": 4.0,
+   "aliases": [
+    "Truss"
+   ]
+  },
+  {
+   "name": "Gordon Brown",
+   "share": 4.0,
+   "aliases": [
+    "Brown"
+   ]
+  },
+  {
+   "name": "John Major",
+   "share": 2.5,
+   "aliases": [
+    "Major"
+   ]
+  },
+  {
+   "name": "Clement Attlee",
+   "share": 1.2,
+   "aliases": [
+    "Attlee"
+   ]
+  },
+  {
+   "name": "Harold Wilson",
+   "share": 1.0,
+   "aliases": [
+    "Wilson"
+   ]
+  },
+  {
+   "name": "Neville Chamberlain",
+   "share": 1.0,
+   "aliases": [
+    "Chamberlain"
+   ]
+  },
+  {
+   "name": "Edward Heath",
+   "share": 0.6,
+   "aliases": [
+    "Heath",
+    "Ted Heath"
+   ]
+  },
+  {
+   "name": "Benjamin Disraeli",
+   "share": 0.6,
+   "aliases": [
+    "Disraeli"
+   ]
+  },
+  {
+   "name": "William Gladstone",
+   "share": 0.6,
+   "aliases": [
+    "Gladstone"
+   ]
+  },
+  {
+   "name": "Robert Walpole",
+   "share": 0.5,
+   "aliases": [
+    "Walpole"
+   ]
+  },
+  {
+   "name": "James Callaghan",
+   "share": 0.4,
+   "aliases": [
+    "Callaghan",
+    "Jim Callaghan"
+   ]
+  },
+  {
+   "name": "Harold Macmillan",
+   "share": 0.4,
+   "aliases": [
+    "Macmillan"
+   ]
+  },
+  {
+   "name": "Anthony Eden",
+   "share": 0.3,
+   "aliases": [
+    "Eden"
+   ]
+  },
+  {
+   "name": "David Lloyd George",
+   "share": 0.4,
+   "aliases": [
+    "Lloyd George"
+   ]
+  },
+  {
+   "name": "William Pitt the Younger",
+   "share": 0.3,
+   "aliases": [
+    "Pitt the Younger",
+    "Pitt"
+   ]
+  },
+  {
+   "name": "Robert Peel",
+   "share": 0.3,
+   "aliases": [
+    "Peel"
+   ]
+  },
+  {
+   "name": "Stanley Baldwin",
+   "share": 0.2,
+   "aliases": [
+    "Baldwin"
+   ]
+  },
+  {
+   "name": "Alec Douglas-Home",
+   "share": 0.15,
+   "aliases": [
+    "Douglas-Home",
+    "Alec Douglas Home"
+   ]
+  },
+  {
+   "name": "Ramsay MacDonald",
+   "share": 0.15,
+   "aliases": [
+    "MacDonald"
+   ]
+  },
+  {
+   "name": "H. H. Asquith",
+   "share": 0.15,
+   "aliases": [
+    "Asquith",
+    "Herbert Asquith"
+   ]
+  },
+  {
+   "name": "Lord Palmerston",
+   "share": 0.15,
+   "aliases": [
+    "Palmerston"
+   ]
+  },
+  {
+   "name": "Duke of Wellington",
+   "share": 0.2,
+   "aliases": [
+    "Wellington"
+   ]
+  },
+  {
+   "name": "William Pitt the Elder",
+   "share": 0.1,
+   "aliases": [
+    "Pitt the Elder",
+    "Earl of Chatham"
+   ]
+  },
+  {
+   "name": "Lord Salisbury",
+   "share": 0.1,
+   "aliases": [
+    "Salisbury",
+    "Marquess of Salisbury"
+   ]
+  },
+  {
+   "name": "Arthur Balfour",
+   "share": 0.1,
+   "aliases": [
+    "Balfour"
+   ]
+  },
+  {
+   "name": "Bonar Law",
+   "share": 0.08,
+   "aliases": [
+    "Andrew Bonar Law"
+   ]
+  },
+  {
+   "name": "Henry Campbell-Bannerman",
+   "share": 0.06,
+   "aliases": [
+    "Campbell-Bannerman"
+   ]
+  },
+  {
+   "name": "Lord Liverpool",
+   "share": 0.06,
+   "aliases": [
+    "Liverpool",
+    "Earl of Liverpool"
+   ]
+  },
+  {
+   "name": "Earl Grey",
+   "share": 0.08,
+   "aliases": [
+    "Charles Grey",
+    "Lord Grey"
+   ]
+  },
+  {
+   "name": "Lord Melbourne",
+   "share": 0.06,
+   "aliases": [
+    "Melbourne"
+   ]
+  },
+  {
+   "name": "Lord John Russell",
+   "share": 0.05,
+   "aliases": [
+    "John Russell",
+    "Earl Russell"
+   ]
+  },
+  {
+   "name": "Earl of Derby",
+   "share": 0.04,
+   "aliases": [
+    "Lord Derby",
+    "Derby"
+   ]
+  },
+  {
+   "name": "Earl of Aberdeen",
+   "share": 0.03,
+   "aliases": [
+    "Lord Aberdeen",
+    "Aberdeen"
+   ]
+  },
+  {
+   "name": "Earl of Rosebery",
+   "share": 0.03,
+   "aliases": [
+    "Lord Rosebery",
+    "Rosebery"
+   ]
+  },
+  {
+   "name": "Spencer Perceval",
+   "share": 0.05,
+   "aliases": [
+    "Perceval"
+   ]
+  },
+  {
+   "name": "George Canning",
+   "share": 0.04,
+   "aliases": [
+    "Canning"
+   ]
+  },
+  {
+   "name": "Lord North",
+   "share": 0.05,
+   "aliases": [
+    "North"
+   ]
+  },
+  {
+   "name": "Henry Pelham",
+   "share": 0.02,
+   "aliases": [
+    "Pelham"
+   ]
+  },
+  {
+   "name": "Duke of Newcastle",
+   "share": 0.02,
+   "aliases": [
+    "Newcastle"
+   ]
+  },
+  {
+   "name": "Earl of Bute",
+   "share": 0.02,
+   "aliases": [
+    "Bute"
+   ]
+  },
+  {
+   "name": "George Grenville",
+   "share": 0.02,
+   "aliases": [
+    "Grenville"
+   ]
+  },
+  {
+   "name": "William Grenville",
+   "share": 0.02,
+   "aliases": [
+    "Lord Grenville"
+   ]
+  },
+  {
+   "name": "Marquess of Rockingham",
+   "share": 0.02,
+   "aliases": [
+    "Rockingham"
+   ]
+  },
+  {
+   "name": "Duke of Grafton",
+   "share": 0.01,
+   "aliases": [
+    "Grafton"
+   ]
+  },
+  {
+   "name": "Earl of Shelburne",
+   "share": 0.01,
+   "aliases": [
+    "Shelburne"
+   ]
+  },
+  {
+   "name": "Duke of Portland",
+   "share": 0.01,
+   "aliases": [
+    "Portland"
+   ]
+  },
+  {
+   "name": "Henry Addington",
+   "share": 0.02,
+   "aliases": [
+    "Addington"
+   ]
+  },
+  {
+   "name": "Viscount Goderich",
+   "share": 0.01,
+   "aliases": [
+    "Goderich"
+   ]
+  },
+  {
+   "name": "Spencer Compton",
+   "share": 0.01,
+   "aliases": [
+    "Earl of Wilmington",
+    "Wilmington"
+   ]
+  },
+  {
+   "name": "Duke of Devonshire",
+   "share": 0.01,
+   "aliases": [
+    "Devonshire"
+   ]
+  }
+ ]
+}

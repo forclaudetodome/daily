@@ -1,0 +1,357 @@
+{
+ "id": "finance",
+ "prompt": "Name a type of financial asset or instrument",
+ "topic": "Financial markets",
+ "difficulty": "hard",
+ "source": "ai-estimated",
+ "method": "Shares are AI-estimated (by Claude) percentages of players who would give each answer first, judged from how famous the answer is, how directly it fits the prompt, and how large the answer pool is. Rarity = 40 × log10(100 ÷ share), capped at 100. They are estimates, not measured survey data.",
+ "answers": [
+  {
+   "name": "Shares",
+   "share": 22.0,
+   "aliases": [
+    "Stocks",
+    "Equities",
+    "Stock",
+    "Share",
+    "Equity"
+   ]
+  },
+  {
+   "name": "Bonds",
+   "share": 18.0,
+   "aliases": [
+    "Bond"
+   ]
+  },
+  {
+   "name": "Cryptocurrency",
+   "share": 6.0,
+   "aliases": [
+    "Crypto",
+    "Bitcoin"
+   ]
+  },
+  {
+   "name": "Options",
+   "share": 5.0,
+   "aliases": [
+    "Option",
+    "Call option",
+    "Put option"
+   ]
+  },
+  {
+   "name": "Futures",
+   "share": 4.0,
+   "aliases": [
+    "Futures contract",
+    "Future"
+   ]
+  },
+  {
+   "name": "Gold",
+   "share": 3.0,
+   "aliases": [
+    "Bullion"
+   ]
+  },
+  {
+   "name": "Cash",
+   "share": 3.0
+  },
+  {
+   "name": "Government bonds",
+   "share": 2.0,
+   "aliases": [
+    "Gilts",
+    "Treasuries",
+    "Gilt",
+    "Treasury bonds"
+   ]
+  },
+  {
+   "name": "Corporate bonds",
+   "share": 1.0
+  },
+  {
+   "name": "ETFs",
+   "share": 2.0,
+   "aliases": [
+    "ETF",
+    "Exchange-traded fund",
+    "Exchange traded fund"
+   ]
+  },
+  {
+   "name": "Index funds",
+   "share": 1.5,
+   "aliases": [
+    "Index fund",
+    "Tracker fund"
+   ]
+  },
+  {
+   "name": "Mutual funds",
+   "share": 1.2,
+   "aliases": [
+    "Mutual fund",
+    "Unit trust"
+   ]
+  },
+  {
+   "name": "Derivatives",
+   "share": 2.0,
+   "aliases": [
+    "Derivative"
+   ]
+  },
+  {
+   "name": "Real estate",
+   "share": 2.0,
+   "aliases": [
+    "Property"
+   ]
+  },
+  {
+   "name": "Commodities",
+   "share": 1.5,
+   "aliases": [
+    "Commodity"
+   ]
+  },
+  {
+   "name": "Forwards",
+   "share": 0.6,
+   "aliases": [
+    "Forward contract"
+   ]
+  },
+  {
+   "name": "Swaps",
+   "share": 0.6,
+   "aliases": [
+    "Swap",
+    "Interest rate swap"
+   ]
+  },
+  {
+   "name": "Credit default swaps",
+   "share": 0.4,
+   "aliases": [
+    "CDS",
+    "Credit default swap"
+   ]
+  },
+  {
+   "name": "Treasury bills",
+   "share": 0.4,
+   "aliases": [
+    "T-bills",
+    "T bills"
+   ]
+  },
+  {
+   "name": "Certificates of deposit",
+   "share": 0.3,
+   "aliases": [
+    "CD",
+    "Certificate of deposit"
+   ]
+  },
+  {
+   "name": "Preferred shares",
+   "share": 0.3,
+   "aliases": [
+    "Preference shares",
+    "Preferred stock"
+   ]
+  },
+  {
+   "name": "Convertible bonds",
+   "share": 0.2,
+   "aliases": [
+    "Convertibles"
+   ]
+  },
+  {
+   "name": "Mortgage-backed securities",
+   "share": 0.3,
+   "aliases": [
+    "MBS",
+    "Mortgage backed securities"
+   ]
+  },
+  {
+   "name": "Collateralised debt obligations",
+   "share": 0.2,
+   "aliases": [
+    "CDO",
+    "CDOs",
+    "Collateralized debt obligations"
+   ]
+  },
+  {
+   "name": "Warrants",
+   "share": 0.15,
+   "aliases": [
+    "Warrant"
+   ]
+  },
+  {
+   "name": "REITs",
+   "share": 0.25,
+   "aliases": [
+    "REIT",
+    "Real estate investment trust"
+   ]
+  },
+  {
+   "name": "Commercial paper",
+   "share": 0.1
+  },
+  {
+   "name": "Junk bonds",
+   "share": 0.3,
+   "aliases": [
+    "High-yield bonds",
+    "High yield bonds"
+   ]
+  },
+  {
+   "name": "Municipal bonds",
+   "share": 0.1,
+   "aliases": [
+    "Munis"
+   ]
+  },
+  {
+   "name": "Index-linked gilts",
+   "share": 0.06,
+   "aliases": [
+    "Inflation-linked bonds",
+    "TIPS"
+   ]
+  },
+  {
+   "name": "Foreign exchange",
+   "share": 0.6,
+   "aliases": [
+    "Forex",
+    "FX",
+    "Currency"
+   ]
+  },
+  {
+   "name": "Hedge funds",
+   "share": 0.4,
+   "aliases": [
+    "Hedge fund"
+   ]
+  },
+  {
+   "name": "Private equity",
+   "share": 0.3
+  },
+  {
+   "name": "Venture capital",
+   "share": 0.2
+  },
+  {
+   "name": "Annuities",
+   "share": 0.2,
+   "aliases": [
+    "Annuity"
+   ]
+  },
+  {
+   "name": "Pensions",
+   "share": 0.3,
+   "aliases": [
+    "Pension"
+   ]
+  },
+  {
+   "name": "Contracts for difference",
+   "share": 0.15,
+   "aliases": [
+    "CFD",
+    "CFDs"
+   ]
+  },
+  {
+   "name": "Asset-backed securities",
+   "share": 0.1,
+   "aliases": [
+    "ABS"
+   ]
+  },
+  {
+   "name": "Repurchase agreements",
+   "share": 0.06,
+   "aliases": [
+    "Repo",
+    "Repos"
+   ]
+  },
+  {
+   "name": "Eurobonds",
+   "share": 0.04,
+   "aliases": [
+    "Eurobond"
+   ]
+  },
+  {
+   "name": "Perpetual bonds",
+   "share": 0.04,
+   "aliases": [
+    "Consols",
+    "Perpetuities"
+   ]
+  },
+  {
+   "name": "Zero-coupon bonds",
+   "share": 0.08,
+   "aliases": [
+    "Zero coupon bond"
+   ]
+  },
+  {
+   "name": "Green bonds",
+   "share": 0.06
+  },
+  {
+   "name": "Spread bets",
+   "share": 0.06,
+   "aliases": [
+    "Spread betting"
+   ]
+  },
+  {
+   "name": "NFTs",
+   "share": 0.3,
+   "aliases": [
+    "Non-fungible tokens"
+   ]
+  },
+  {
+   "name": "Stablecoins",
+   "share": 0.05,
+   "aliases": [
+    "Stablecoin"
+   ]
+  },
+  {
+   "name": "Premium Bonds",
+   "share": 0.2
+  },
+  {
+   "name": "ISAs",
+   "share": 0.3,
+   "aliases": [
+    "ISA",
+    "Stocks and shares ISA"
+   ]
+  }
+ ]
+}

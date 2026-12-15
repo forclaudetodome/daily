@@ -1,0 +1,319 @@
+{
+ "id": "coldwar",
+ "prompt": "Name an event, crisis or conflict of the Cold War",
+ "topic": "The Cold War",
+ "difficulty": "medium",
+ "source": "ai-estimated",
+ "method": "Shares are AI-estimated (by Claude) percentages of players who would give each answer first, judged from how famous the answer is, how directly it fits the prompt, and how large the answer pool is. Rarity = 40 × log10(100 ÷ share), capped at 100. They are estimates, not measured survey data.",
+ "answers": [
+  {
+   "name": "Cuban Missile Crisis",
+   "share": 22.0
+  },
+  {
+   "name": "Fall of the Berlin Wall",
+   "share": 12.0,
+   "aliases": [
+    "Berlin Wall",
+    "Fall of Berlin Wall"
+   ]
+  },
+  {
+   "name": "Vietnam War",
+   "share": 12.0,
+   "aliases": [
+    "Vietnam"
+   ]
+  },
+  {
+   "name": "Korean War",
+   "share": 7.0,
+   "aliases": [
+    "Korea"
+   ]
+  },
+  {
+   "name": "Space Race",
+   "share": 6.0,
+   "aliases": [
+    "Moon landing",
+    "Apollo 11"
+   ]
+  },
+  {
+   "name": "Berlin Blockade",
+   "share": 4.0,
+   "aliases": [
+    "Berlin Airlift"
+   ]
+  },
+  {
+   "name": "Bay of Pigs invasion",
+   "share": 4.0,
+   "aliases": [
+    "Bay of Pigs"
+   ]
+  },
+  {
+   "name": "Soviet-Afghan War",
+   "share": 3.0,
+   "aliases": [
+    "Soviet invasion of Afghanistan",
+    "Afghanistan War"
+   ]
+  },
+  {
+   "name": "Chernobyl disaster",
+   "share": 2.0,
+   "aliases": [
+    "Chernobyl"
+   ]
+  },
+  {
+   "name": "Sputnik launch",
+   "share": 2.0,
+   "aliases": [
+    "Sputnik"
+   ]
+  },
+  {
+   "name": "Hungarian Revolution",
+   "share": 1.2,
+   "aliases": [
+    "Hungarian uprising",
+    "1956 Hungarian Revolution"
+   ]
+  },
+  {
+   "name": "Prague Spring",
+   "share": 1.2
+  },
+  {
+   "name": "Marshall Plan",
+   "share": 1.5
+  },
+  {
+   "name": "Truman Doctrine",
+   "share": 1.0
+  },
+  {
+   "name": "Formation of NATO",
+   "share": 1.2,
+   "aliases": [
+    "NATO"
+   ]
+  },
+  {
+   "name": "Warsaw Pact",
+   "share": 1.0
+  },
+  {
+   "name": "Collapse of the Soviet Union",
+   "share": 2.0,
+   "aliases": [
+    "Dissolution of the USSR",
+    "Fall of the Soviet Union"
+   ]
+  },
+  {
+   "name": "U-2 incident",
+   "share": 0.8,
+   "aliases": [
+    "U2 incident",
+    "Gary Powers"
+   ]
+  },
+  {
+   "name": "Able Archer 83",
+   "share": 0.5,
+   "aliases": [
+    "Able Archer"
+   ]
+  },
+  {
+   "name": "Yalta Conference",
+   "share": 0.6,
+   "aliases": [
+    "Yalta"
+   ]
+  },
+  {
+   "name": "Potsdam Conference",
+   "share": 0.5,
+   "aliases": [
+    "Potsdam"
+   ]
+  },
+  {
+   "name": "Iron Curtain speech",
+   "share": 0.6,
+   "aliases": [
+    "Iron Curtain"
+   ]
+  },
+  {
+   "name": "McCarthyism",
+   "share": 0.8,
+   "aliases": [
+    "Red Scare"
+   ]
+  },
+  {
+   "name": "Arms race",
+   "share": 1.0
+  },
+  {
+   "name": "SALT treaties",
+   "share": 0.4,
+   "aliases": [
+    "SALT I",
+    "SALT II",
+    "Strategic Arms Limitation Talks"
+   ]
+  },
+  {
+   "name": "INF Treaty",
+   "share": 0.2,
+   "aliases": [
+    "Intermediate-Range Nuclear Forces Treaty"
+   ]
+  },
+  {
+   "name": "Reykjavik Summit",
+   "share": 0.3
+  },
+  {
+   "name": "Nixon's visit to China",
+   "share": 0.4,
+   "aliases": [
+    "Nixon in China"
+   ]
+  },
+  {
+   "name": "Détente",
+   "share": 0.5,
+   "aliases": [
+    "Detente"
+   ]
+  },
+  {
+   "name": "Glasnost",
+   "share": 0.5,
+   "aliases": [
+    "Perestroika"
+   ]
+  },
+  {
+   "name": "Solidarity movement",
+   "share": 0.3,
+   "aliases": [
+    "Solidarity"
+   ]
+  },
+  {
+   "name": "Velvet Revolution",
+   "share": 0.4
+  },
+  {
+   "name": "Tet Offensive",
+   "share": 0.4
+  },
+  {
+   "name": "Suez Crisis",
+   "share": 0.4
+  },
+  {
+   "name": "Greek Civil War",
+   "share": 0.15
+  },
+  {
+   "name": "Angolan Civil War",
+   "share": 0.1
+  },
+  {
+   "name": "Chinese Civil War",
+   "share": 0.2
+  },
+  {
+   "name": "Sino-Soviet split",
+   "share": 0.2
+  },
+  {
+   "name": "1983 Soviet nuclear false alarm",
+   "share": 0.1,
+   "aliases": [
+    "Stanislav Petrov"
+   ]
+  },
+  {
+   "name": "Strategic Defense Initiative",
+   "share": 0.3,
+   "aliases": [
+    "Star Wars programme",
+    "SDI"
+   ]
+  },
+  {
+   "name": "Hungarian border opening",
+   "share": 0.05,
+   "aliases": [
+    "Pan-European Picnic"
+   ]
+  },
+  {
+   "name": "Brezhnev Doctrine",
+   "share": 0.15
+  },
+  {
+   "name": "Mutually assured destruction",
+   "share": 0.4,
+   "aliases": [
+    "MAD"
+   ]
+  },
+  {
+   "name": "Kitchen Debate",
+   "share": 0.1
+  },
+  {
+   "name": "Gulf of Tonkin incident",
+   "share": 0.2,
+   "aliases": [
+    "Gulf of Tonkin"
+   ]
+  },
+  {
+   "name": "Iran-Contra affair",
+   "share": 0.2,
+   "aliases": [
+    "Iran Contra"
+   ]
+  },
+  {
+   "name": "Soviet invasion of Czechoslovakia",
+   "share": 0.2,
+   "aliases": [
+    "Invasion of Czechoslovakia"
+   ]
+  },
+  {
+   "name": "Construction of the Berlin Wall",
+   "share": 0.5
+  },
+  {
+   "name": "Chilean coup of 1973",
+   "share": 0.1,
+   "aliases": [
+    "Chilean coup",
+    "Pinochet coup"
+   ]
+  },
+  {
+   "name": "Nicaraguan Revolution",
+   "share": 0.05,
+   "aliases": [
+    "Contra War"
+   ]
+  }
+ ]
+}

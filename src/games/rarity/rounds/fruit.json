@@ -1,0 +1,282 @@
+{
+ "id": "fruit",
+ "prompt": "Name a fruit",
+ "topic": "Food",
+ "difficulty": "easy",
+ "source": "ai-estimated",
+ "method": "Shares are AI-estimated (by Claude) percentages of players who would give each answer first, judged from how famous the answer is, how directly it fits the prompt, and how large the answer pool is. Rarity = 40 × log10(100 ÷ share), capped at 100. They are estimates, not measured survey data.",
+ "answers": [
+  {
+   "name": "Apple",
+   "share": 28.0
+  },
+  {
+   "name": "Banana",
+   "share": 16.0
+  },
+  {
+   "name": "Orange",
+   "share": 12.0
+  },
+  {
+   "name": "Strawberry",
+   "share": 6.0
+  },
+  {
+   "name": "Grape",
+   "share": 4.0,
+   "aliases": [
+    "Grapes"
+   ]
+  },
+  {
+   "name": "Mango",
+   "share": 4.0
+  },
+  {
+   "name": "Pear",
+   "share": 3.0
+  },
+  {
+   "name": "Pineapple",
+   "share": 3.0
+  },
+  {
+   "name": "Watermelon",
+   "share": 2.5
+  },
+  {
+   "name": "Kiwi",
+   "share": 2.0,
+   "aliases": [
+    "Kiwi fruit"
+   ]
+  },
+  {
+   "name": "Cherry",
+   "share": 2.0
+  },
+  {
+   "name": "Peach",
+   "share": 1.5
+  },
+  {
+   "name": "Lemon",
+   "share": 1.5
+  },
+  {
+   "name": "Blueberry",
+   "share": 1.2
+  },
+  {
+   "name": "Raspberry",
+   "share": 1.0
+  },
+  {
+   "name": "Plum",
+   "share": 1.0
+  },
+  {
+   "name": "Melon",
+   "share": 0.8,
+   "aliases": [
+    "Cantaloupe",
+    "Honeydew"
+   ]
+  },
+  {
+   "name": "Lime",
+   "share": 0.6
+  },
+  {
+   "name": "Coconut",
+   "share": 0.6
+  },
+  {
+   "name": "Pomegranate",
+   "share": 0.6
+  },
+  {
+   "name": "Apricot",
+   "share": 0.5
+  },
+  {
+   "name": "Grapefruit",
+   "share": 0.5
+  },
+  {
+   "name": "Avocado",
+   "share": 0.5
+  },
+  {
+   "name": "Fig",
+   "share": 0.4
+  },
+  {
+   "name": "Papaya",
+   "share": 0.4
+  },
+  {
+   "name": "Passion fruit",
+   "share": 0.4
+  },
+  {
+   "name": "Tomato",
+   "share": 0.5
+  },
+  {
+   "name": "Nectarine",
+   "share": 0.3
+  },
+  {
+   "name": "Blackberry",
+   "share": 0.4
+  },
+  {
+   "name": "Lychee",
+   "share": 0.3,
+   "aliases": [
+    "Litchi"
+   ]
+  },
+  {
+   "name": "Dragon fruit",
+   "share": 0.3,
+   "aliases": [
+    "Pitaya"
+   ]
+  },
+  {
+   "name": "Date",
+   "share": 0.25
+  },
+  {
+   "name": "Clementine",
+   "share": 0.3,
+   "aliases": [
+    "Satsuma",
+    "Tangerine",
+    "Mandarin"
+   ]
+  },
+  {
+   "name": "Cranberry",
+   "share": 0.2
+  },
+  {
+   "name": "Guava",
+   "share": 0.2
+  },
+  {
+   "name": "Gooseberry",
+   "share": 0.15
+  },
+  {
+   "name": "Persimmon",
+   "share": 0.1,
+   "aliases": [
+    "Sharon fruit"
+   ]
+  },
+  {
+   "name": "Quince",
+   "share": 0.08
+  },
+  {
+   "name": "Rhubarb",
+   "share": 0.15
+  },
+  {
+   "name": "Durian",
+   "share": 0.15
+  },
+  {
+   "name": "Jackfruit",
+   "share": 0.12
+  },
+  {
+   "name": "Starfruit",
+   "share": 0.1,
+   "aliases": [
+    "Carambola"
+   ]
+  },
+  {
+   "name": "Kumquat",
+   "share": 0.08
+  },
+  {
+   "name": "Elderberry",
+   "share": 0.06
+  },
+  {
+   "name": "Mulberry",
+   "share": 0.06
+  },
+  {
+   "name": "Blackcurrant",
+   "share": 0.1,
+   "aliases": [
+    "Redcurrant",
+    "Currant"
+   ]
+  },
+  {
+   "name": "Damson",
+   "share": 0.04
+  },
+  {
+   "name": "Rambutan",
+   "share": 0.05
+  },
+  {
+   "name": "Mangosteen",
+   "share": 0.04
+  },
+  {
+   "name": "Physalis",
+   "share": 0.04,
+   "aliases": [
+    "Cape gooseberry"
+   ]
+  },
+  {
+   "name": "Feijoa",
+   "share": 0.02
+  },
+  {
+   "name": "Loquat",
+   "share": 0.02
+  },
+  {
+   "name": "Tamarind",
+   "share": 0.04
+  },
+  {
+   "name": "Ackee",
+   "share": 0.03
+  },
+  {
+   "name": "Salak",
+   "share": 0.01,
+   "aliases": [
+    "Snake fruit"
+   ]
+  },
+  {
+   "name": "Cherimoya",
+   "share": 0.01,
+   "aliases": [
+    "Custard apple"
+   ]
+  },
+  {
+   "name": "Medlar",
+   "share": 0.01
+  },
+  {
+   "name": "Yuzu",
+   "share": 0.04
+  }
+ ]
+}

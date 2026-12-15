@@ -1,0 +1,405 @@
+{
+ "id": "mathematician",
+ "prompt": "Name a famous mathematician",
+ "topic": "Famous mathematicians",
+ "difficulty": "medium",
+ "source": "ai-estimated",
+ "method": "Shares are AI-estimated (by Claude) percentages of players who would give each answer first, judged from how famous the answer is, how directly it fits the prompt, and how large the answer pool is. Rarity = 40 × log10(100 ÷ share), capped at 100. They are estimates, not measured survey data.",
+ "answers": [
+  {
+   "name": "Pythagoras",
+   "share": 16.0
+  },
+  {
+   "name": "Isaac Newton",
+   "share": 14.0,
+   "aliases": [
+    "Newton"
+   ]
+  },
+  {
+   "name": "Albert Einstein",
+   "share": 8.0,
+   "aliases": [
+    "Einstein"
+   ]
+  },
+  {
+   "name": "Euclid",
+   "share": 6.0
+  },
+  {
+   "name": "Archimedes",
+   "share": 5.0
+  },
+  {
+   "name": "Alan Turing",
+   "share": 5.0,
+   "aliases": [
+    "Turing"
+   ]
+  },
+  {
+   "name": "Leonhard Euler",
+   "share": 4.0,
+   "aliases": [
+    "Euler"
+   ]
+  },
+  {
+   "name": "Carl Friedrich Gauss",
+   "share": 3.5,
+   "aliases": [
+    "Gauss"
+   ]
+  },
+  {
+   "name": "Pierre de Fermat",
+   "share": 2.5,
+   "aliases": [
+    "Fermat"
+   ]
+  },
+  {
+   "name": "Gottfried Leibniz",
+   "share": 2.0,
+   "aliases": [
+    "Leibniz"
+   ]
+  },
+  {
+   "name": "Blaise Pascal",
+   "share": 2.0,
+   "aliases": [
+    "Pascal"
+   ]
+  },
+  {
+   "name": "René Descartes",
+   "share": 2.0,
+   "aliases": [
+    "Rene Descartes",
+    "Descartes"
+   ]
+  },
+  {
+   "name": "Ada Lovelace",
+   "share": 2.0,
+   "aliases": [
+    "Lovelace"
+   ]
+  },
+  {
+   "name": "Fibonacci",
+   "share": 2.0,
+   "aliases": [
+    "Leonardo of Pisa"
+   ]
+  },
+  {
+   "name": "Bernhard Riemann",
+   "share": 1.0,
+   "aliases": [
+    "Riemann"
+   ]
+  },
+  {
+   "name": "Srinivasa Ramanujan",
+   "share": 1.0,
+   "aliases": [
+    "Ramanujan"
+   ]
+  },
+  {
+   "name": "Kurt Gödel",
+   "share": 0.8,
+   "aliases": [
+    "Kurt Godel",
+    "Gödel",
+    "Godel"
+   ]
+  },
+  {
+   "name": "John Nash",
+   "share": 0.8,
+   "aliases": [
+    "Nash"
+   ]
+  },
+  {
+   "name": "Terence Tao",
+   "share": 0.6,
+   "aliases": [
+    "Terry Tao",
+    "Tao"
+   ]
+  },
+  {
+   "name": "Andrew Wiles",
+   "share": 0.6,
+   "aliases": [
+    "Wiles"
+   ]
+  },
+  {
+   "name": "Hypatia",
+   "share": 0.5
+  },
+  {
+   "name": "Emmy Noether",
+   "share": 0.5,
+   "aliases": [
+    "Noether"
+   ]
+  },
+  {
+   "name": "Georg Cantor",
+   "share": 0.5,
+   "aliases": [
+    "Cantor"
+   ]
+  },
+  {
+   "name": "David Hilbert",
+   "share": 0.5,
+   "aliases": [
+    "Hilbert"
+   ]
+  },
+  {
+   "name": "Joseph-Louis Lagrange",
+   "share": 0.4,
+   "aliases": [
+    "Lagrange"
+   ]
+  },
+  {
+   "name": "Pierre-Simon Laplace",
+   "share": 0.4,
+   "aliases": [
+    "Laplace"
+   ]
+  },
+  {
+   "name": "Augustin-Louis Cauchy",
+   "share": 0.3,
+   "aliases": [
+    "Cauchy"
+   ]
+  },
+  {
+   "name": "Évariste Galois",
+   "share": 0.4,
+   "aliases": [
+    "Evariste Galois",
+    "Galois"
+   ]
+  },
+  {
+   "name": "Henri Poincaré",
+   "share": 0.3,
+   "aliases": [
+    "Poincaré",
+    "Poincare"
+   ]
+  },
+  {
+   "name": "John von Neumann",
+   "share": 0.5,
+   "aliases": [
+    "von Neumann"
+   ]
+  },
+  {
+   "name": "Grigori Perelman",
+   "share": 0.3,
+   "aliases": [
+    "Perelman"
+   ]
+  },
+  {
+   "name": "George Boole",
+   "share": 0.4,
+   "aliases": [
+    "Boole"
+   ]
+  },
+  {
+   "name": "Charles Babbage",
+   "share": 0.4,
+   "aliases": [
+    "Babbage"
+   ]
+  },
+  {
+   "name": "Thomas Bayes",
+   "share": 0.3,
+   "aliases": [
+    "Bayes"
+   ]
+  },
+  {
+   "name": "Paul Erdős",
+   "share": 0.3,
+   "aliases": [
+    "Paul Erdos",
+    "Erdős",
+    "Erdos"
+   ]
+  },
+  {
+   "name": "Al-Khwarizmi",
+   "share": 0.3,
+   "aliases": [
+    "Muhammad ibn Musa al-Khwarizmi"
+   ]
+  },
+  {
+   "name": "Omar Khayyam",
+   "share": 0.15
+  },
+  {
+   "name": "Brahmagupta",
+   "share": 0.15
+  },
+  {
+   "name": "Aryabhata",
+   "share": 0.2
+  },
+  {
+   "name": "Sophie Germain",
+   "share": 0.15
+  },
+  {
+   "name": "Maryam Mirzakhani",
+   "share": 0.15,
+   "aliases": [
+    "Mirzakhani"
+   ]
+  },
+  {
+   "name": "Katherine Johnson",
+   "share": 0.3
+  },
+  {
+   "name": "John Napier",
+   "share": 0.2,
+   "aliases": [
+    "Napier"
+   ]
+  },
+  {
+   "name": "Benoit Mandelbrot",
+   "share": 0.3,
+   "aliases": [
+    "Mandelbrot"
+   ]
+  },
+  {
+   "name": "Alexander Grothendieck",
+   "share": 0.1,
+   "aliases": [
+    "Grothendieck"
+   ]
+  },
+  {
+   "name": "Niels Henrik Abel",
+   "share": 0.1,
+   "aliases": [
+    "Abel"
+   ]
+  },
+  {
+   "name": "Joseph Fourier",
+   "share": 0.2,
+   "aliases": [
+    "Fourier"
+   ]
+  },
+  {
+   "name": "Bertrand Russell",
+   "share": 0.3,
+   "aliases": [
+    "Russell"
+   ]
+  },
+  {
+   "name": "Daniel Bernoulli",
+   "share": 0.15,
+   "aliases": [
+    "Bernoulli",
+    "Jacob Bernoulli",
+    "Johann Bernoulli"
+   ]
+  },
+  {
+   "name": "Karl Weierstrass",
+   "share": 0.08,
+   "aliases": [
+    "Weierstrass"
+   ]
+  },
+  {
+   "name": "Sofia Kovalevskaya",
+   "share": 0.05,
+   "aliases": [
+    "Kovalevskaya"
+   ]
+  },
+  {
+   "name": "Thales of Miletus",
+   "share": 0.2,
+   "aliases": [
+    "Thales"
+   ]
+  },
+  {
+   "name": "Eratosthenes",
+   "share": 0.15
+  },
+  {
+   "name": "Apollonius of Perga",
+   "share": 0.05,
+   "aliases": [
+    "Apollonius"
+   ]
+  },
+  {
+   "name": "Diophantus",
+   "share": 0.1
+  },
+  {
+   "name": "Girolamo Cardano",
+   "share": 0.06,
+   "aliases": [
+    "Cardano"
+   ]
+  },
+  {
+   "name": "Andrey Kolmogorov",
+   "share": 0.08,
+   "aliases": [
+    "Kolmogorov"
+   ]
+  },
+  {
+   "name": "John Conway",
+   "share": 0.15,
+   "aliases": [
+    "John Horton Conway",
+    "Conway"
+   ]
+  },
+  {
+   "name": "Roger Penrose",
+   "share": 0.2,
+   "aliases": [
+    "Penrose"
+   ]
+  },
+  {
+   "name": "Hannah Fry",
+   "share": 0.3
+  }
+ ]
+}

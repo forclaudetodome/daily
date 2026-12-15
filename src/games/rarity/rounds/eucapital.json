@@ -1,0 +1,228 @@
+{
+ "id": "eucapital",
+ "prompt": "Name a capital city in Europe",
+ "topic": "World geography",
+ "difficulty": "easy",
+ "source": "ai-estimated",
+ "method": "Shares are AI-estimated (by Claude) percentages of players who would give each answer first, judged from how famous the answer is, how directly it fits the prompt, and how large the answer pool is. Rarity = 40 × log10(100 ÷ share), capped at 100. They are estimates, not measured survey data.",
+ "answers": [
+  {
+   "name": "London",
+   "share": 18.0
+  },
+  {
+   "name": "Paris",
+   "share": 18.0
+  },
+  {
+   "name": "Berlin",
+   "share": 10.0
+  },
+  {
+   "name": "Rome",
+   "share": 9.0
+  },
+  {
+   "name": "Madrid",
+   "share": 8.0
+  },
+  {
+   "name": "Amsterdam",
+   "share": 4.0
+  },
+  {
+   "name": "Dublin",
+   "share": 3.0
+  },
+  {
+   "name": "Lisbon",
+   "share": 3.0
+  },
+  {
+   "name": "Vienna",
+   "share": 2.5
+  },
+  {
+   "name": "Athens",
+   "share": 2.5
+  },
+  {
+   "name": "Brussels",
+   "share": 2.0
+  },
+  {
+   "name": "Moscow",
+   "share": 2.0
+  },
+  {
+   "name": "Prague",
+   "share": 2.0
+  },
+  {
+   "name": "Stockholm",
+   "share": 1.5
+  },
+  {
+   "name": "Oslo",
+   "share": 1.5
+  },
+  {
+   "name": "Copenhagen",
+   "share": 1.5
+  },
+  {
+   "name": "Warsaw",
+   "share": 1.2
+  },
+  {
+   "name": "Budapest",
+   "share": 1.2
+  },
+  {
+   "name": "Helsinki",
+   "share": 1.0
+  },
+  {
+   "name": "Edinburgh",
+   "share": 1.0
+  },
+  {
+   "name": "Cardiff",
+   "share": 0.6
+  },
+  {
+   "name": "Bern",
+   "share": 0.6
+  },
+  {
+   "name": "Kyiv",
+   "share": 0.8,
+   "aliases": [
+    "Kiev"
+   ]
+  },
+  {
+   "name": "Reykjavik",
+   "share": 0.6,
+   "aliases": [
+    "Reykjavík"
+   ]
+  },
+  {
+   "name": "Bucharest",
+   "share": 0.5
+  },
+  {
+   "name": "Belgrade",
+   "share": 0.4
+  },
+  {
+   "name": "Sofia",
+   "share": 0.4
+  },
+  {
+   "name": "Zagreb",
+   "share": 0.3
+  },
+  {
+   "name": "Belfast",
+   "share": 0.4
+  },
+  {
+   "name": "Riga",
+   "share": 0.3
+  },
+  {
+   "name": "Tallinn",
+   "share": 0.25
+  },
+  {
+   "name": "Vilnius",
+   "share": 0.25
+  },
+  {
+   "name": "Bratislava",
+   "share": 0.25
+  },
+  {
+   "name": "Ljubljana",
+   "share": 0.2
+  },
+  {
+   "name": "Luxembourg",
+   "share": 0.3,
+   "aliases": [
+    "Luxembourg City"
+   ]
+  },
+  {
+   "name": "Monaco",
+   "share": 0.3
+  },
+  {
+   "name": "Valletta",
+   "share": 0.15
+  },
+  {
+   "name": "Minsk",
+   "share": 0.2
+  },
+  {
+   "name": "Sarajevo",
+   "share": 0.15
+  },
+  {
+   "name": "Tirana",
+   "share": 0.12
+  },
+  {
+   "name": "Skopje",
+   "share": 0.1
+  },
+  {
+   "name": "Podgorica",
+   "share": 0.06
+  },
+  {
+   "name": "Chisinau",
+   "share": 0.05,
+   "aliases": [
+    "Chișinău"
+   ]
+  },
+  {
+   "name": "Andorra la Vella",
+   "share": 0.06
+  },
+  {
+   "name": "Vaduz",
+   "share": 0.05
+  },
+  {
+   "name": "San Marino",
+   "share": 0.08
+  },
+  {
+   "name": "Vatican City",
+   "share": 0.2,
+   "aliases": [
+    "Vatican"
+   ]
+  },
+  {
+   "name": "Nicosia",
+   "share": 0.1
+  },
+  {
+   "name": "Pristina",
+   "share": 0.05,
+   "aliases": [
+    "Prishtina"
+   ]
+  },
+  {
+   "name": "Ankara",
+   "share": 0.2
+  }
+ ]
+}

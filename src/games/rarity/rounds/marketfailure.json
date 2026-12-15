@@ -1,0 +1,387 @@
+{
+ "id": "marketfailure",
+ "prompt": "Name a concept, policy or example linked to market failure (A-level Economics)",
+ "topic": "A-level Edexcel Economics, market failure",
+ "difficulty": "medium",
+ "source": "ai-estimated",
+ "method": "Shares are AI-estimated (by Claude) percentages of players who would give each answer first, judged from how famous the answer is, how directly it fits the prompt, and how large the answer pool is. Rarity = 40 × log10(100 ÷ share), capped at 100. They are estimates, not measured survey data.",
+ "answers": [
+  {
+   "name": "Externalities",
+   "share": 12.0,
+   "aliases": [
+    "Externality"
+   ]
+  },
+  {
+   "name": "Negative externality",
+   "share": 9.0,
+   "aliases": [
+    "Negative externalities",
+    "External cost"
+   ]
+  },
+  {
+   "name": "Public goods",
+   "share": 9.0,
+   "aliases": [
+    "Public good"
+   ]
+  },
+  {
+   "name": "Positive externality",
+   "share": 6.0,
+   "aliases": [
+    "Positive externalities",
+    "External benefit"
+   ]
+  },
+  {
+   "name": "Merit goods",
+   "share": 6.0,
+   "aliases": [
+    "Merit good"
+   ]
+  },
+  {
+   "name": "Demerit goods",
+   "share": 6.0,
+   "aliases": [
+    "Demerit good"
+   ]
+  },
+  {
+   "name": "Information failure",
+   "share": 5.0,
+   "aliases": [
+    "Asymmetric information",
+    "Imperfect information"
+   ]
+  },
+  {
+   "name": "Taxation",
+   "share": 3.0,
+   "aliases": [
+    "Indirect tax",
+    "Pigouvian tax",
+    "Tax"
+   ]
+  },
+  {
+   "name": "Subsidies",
+   "share": 3.0,
+   "aliases": [
+    "Subsidy"
+   ]
+  },
+  {
+   "name": "Pollution",
+   "share": 3.0
+  },
+  {
+   "name": "Free rider problem",
+   "share": 3.0,
+   "aliases": [
+    "Free-rider problem",
+    "Free riding",
+    "Free rider"
+   ]
+  },
+  {
+   "name": "Monopoly",
+   "share": 2.5,
+   "aliases": [
+    "Monopoly power"
+   ]
+  },
+  {
+   "name": "Tragedy of the commons",
+   "share": 2.0,
+   "aliases": [
+    "Tragedy of commons"
+   ]
+  },
+  {
+   "name": "Minimum price",
+   "share": 1.5,
+   "aliases": [
+    "Minimum unit pricing",
+    "Price floor"
+   ]
+  },
+  {
+   "name": "Maximum price",
+   "share": 1.2,
+   "aliases": [
+    "Price ceiling",
+    "Price cap"
+   ]
+  },
+  {
+   "name": "Tradable pollution permits",
+   "share": 1.5,
+   "aliases": [
+    "Pollution permits",
+    "Emissions trading",
+    "Carbon permits",
+    "Cap and trade"
+   ]
+  },
+  {
+   "name": "Government failure",
+   "share": 2.0
+  },
+  {
+   "name": "State provision",
+   "share": 1.0,
+   "aliases": [
+    "Government provision"
+   ]
+  },
+  {
+   "name": "Regulation",
+   "share": 1.5
+  },
+  {
+   "name": "Non-excludability",
+   "share": 1.0,
+   "aliases": [
+    "Non-excludable"
+   ]
+  },
+  {
+   "name": "Non-rivalry",
+   "share": 1.0,
+   "aliases": [
+    "Non-rival"
+   ]
+  },
+  {
+   "name": "Moral hazard",
+   "share": 1.0
+  },
+  {
+   "name": "Adverse selection",
+   "share": 0.8
+  },
+  {
+   "name": "Deadweight loss",
+   "share": 1.0,
+   "aliases": [
+    "Welfare loss"
+   ]
+  },
+  {
+   "name": "Marginal social cost",
+   "share": 0.8,
+   "aliases": [
+    "MSC"
+   ]
+  },
+  {
+   "name": "Marginal social benefit",
+   "share": 0.8,
+   "aliases": [
+    "MSB"
+   ]
+  },
+  {
+   "name": "Social optimum",
+   "share": 0.5,
+   "aliases": [
+    "Socially optimal output"
+   ]
+  },
+  {
+   "name": "Property rights",
+   "share": 0.5,
+   "aliases": [
+    "Extension of property rights"
+   ]
+  },
+  {
+   "name": "Climate change",
+   "share": 1.5,
+   "aliases": [
+    "Global warming"
+   ]
+  },
+  {
+   "name": "Sugar tax",
+   "share": 1.5,
+   "aliases": [
+    "Soft Drinks Industry Levy",
+    "Sugar levy"
+   ]
+  },
+  {
+   "name": "Congestion charge",
+   "share": 0.8,
+   "aliases": [
+    "London congestion charge"
+   ]
+  },
+  {
+   "name": "Traffic congestion",
+   "share": 0.5,
+   "aliases": [
+    "Congestion"
+   ]
+  },
+  {
+   "name": "Lighthouse",
+   "share": 0.6,
+   "aliases": [
+    "Lighthouses"
+   ]
+  },
+  {
+   "name": "Street lighting",
+   "share": 0.4,
+   "aliases": [
+    "Streetlights"
+   ]
+  },
+  {
+   "name": "National defence",
+   "share": 0.6,
+   "aliases": [
+    "Defence",
+    "Defense"
+   ]
+  },
+  {
+   "name": "Education",
+   "share": 0.6
+  },
+  {
+   "name": "Healthcare",
+   "share": 0.6,
+   "aliases": [
+    "NHS"
+   ]
+  },
+  {
+   "name": "Cigarettes",
+   "share": 0.6,
+   "aliases": [
+    "Smoking",
+    "Tobacco"
+   ]
+  },
+  {
+   "name": "Alcohol",
+   "share": 0.5
+  },
+  {
+   "name": "Vaccinations",
+   "share": 0.5,
+   "aliases": [
+    "Vaccines"
+   ]
+  },
+  {
+   "name": "Quasi-public goods",
+   "share": 0.5,
+   "aliases": [
+    "Quasi public good"
+   ]
+  },
+  {
+   "name": "Immobility of labour",
+   "share": 0.4,
+   "aliases": [
+    "Factor immobility",
+    "Labour immobility"
+   ]
+  },
+  {
+   "name": "Geographical immobility",
+   "share": 0.2
+  },
+  {
+   "name": "Occupational immobility",
+   "share": 0.2
+  },
+  {
+   "name": "Unstable commodity prices",
+   "share": 0.15,
+   "aliases": [
+    "Commodity price instability"
+   ]
+  },
+  {
+   "name": "Principal-agent problem",
+   "share": 0.3,
+   "aliases": [
+    "Principal agent problem"
+   ]
+  },
+  {
+   "name": "Pigou",
+   "share": 0.1,
+   "aliases": [
+    "Arthur Pigou"
+   ]
+  },
+  {
+   "name": "Coase theorem",
+   "share": 0.1,
+   "aliases": [
+    "Coase"
+   ]
+  },
+  {
+   "name": "Nudge theory",
+   "share": 0.4,
+   "aliases": [
+    "Nudges",
+    "Behavioural economics"
+   ]
+  },
+  {
+   "name": "Information provision",
+   "share": 0.3,
+   "aliases": [
+    "Advertising campaigns"
+   ]
+  },
+  {
+   "name": "Buffer stocks",
+   "share": 0.15,
+   "aliases": [
+    "Buffer stock schemes"
+   ]
+  },
+  {
+   "name": "Law of unintended consequences",
+   "share": 0.2,
+   "aliases": [
+    "Unintended consequences"
+   ]
+  },
+  {
+   "name": "Regulatory capture",
+   "share": 0.15
+  },
+  {
+   "name": "Excess burden",
+   "share": 0.05
+  },
+  {
+   "name": "Market-based policies",
+   "share": 0.2
+  },
+  {
+   "name": "Overfishing",
+   "share": 0.3
+  },
+  {
+   "name": "Plastic bag charge",
+   "share": 0.3,
+   "aliases": [
+    "Plastic bag levy"
+   ]
+  }
+ ]
+}

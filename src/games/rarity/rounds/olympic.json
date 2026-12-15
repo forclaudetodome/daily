@@ -1,0 +1,281 @@
+{
+ "id": "olympic",
+ "prompt": "Name a sport in the Summer Olympics",
+ "topic": "Sport",
+ "difficulty": "easy",
+ "source": "ai-estimated",
+ "method": "Shares are AI-estimated (by Claude) percentages of players who would give each answer first, judged from how famous the answer is, how directly it fits the prompt, and how large the answer pool is. Rarity = 40 × log10(100 ÷ share), capped at 100. They are estimates, not measured survey data.",
+ "answers": [
+  {
+   "name": "Athletics",
+   "share": 12.0,
+   "aliases": [
+    "Track and field",
+    "Running",
+    "Sprinting"
+   ]
+  },
+  {
+   "name": "Swimming",
+   "share": 14.0
+  },
+  {
+   "name": "Gymnastics",
+   "share": 9.0
+  },
+  {
+   "name": "Football",
+   "share": 6.0,
+   "aliases": [
+    "Soccer"
+   ]
+  },
+  {
+   "name": "Basketball",
+   "share": 6.0
+  },
+  {
+   "name": "Boxing",
+   "share": 5.0
+  },
+  {
+   "name": "Tennis",
+   "share": 4.0
+  },
+  {
+   "name": "Cycling",
+   "share": 4.0
+  },
+  {
+   "name": "Rowing",
+   "share": 3.5
+  },
+  {
+   "name": "Diving",
+   "share": 2.5
+  },
+  {
+   "name": "Volleyball",
+   "share": 2.5,
+   "aliases": [
+    "Beach volleyball"
+   ]
+  },
+  {
+   "name": "Hockey",
+   "share": 2.0,
+   "aliases": [
+    "Field hockey"
+   ]
+  },
+  {
+   "name": "Fencing",
+   "share": 2.0
+  },
+  {
+   "name": "Archery",
+   "share": 2.0
+  },
+  {
+   "name": "Judo",
+   "share": 1.5
+  },
+  {
+   "name": "Wrestling",
+   "share": 1.5
+  },
+  {
+   "name": "Weightlifting",
+   "share": 1.5
+  },
+  {
+   "name": "Sailing",
+   "share": 1.2
+  },
+  {
+   "name": "Equestrian",
+   "share": 1.2,
+   "aliases": [
+    "Showjumping",
+    "Dressage",
+    "Horse riding"
+   ]
+  },
+  {
+   "name": "Triathlon",
+   "share": 1.0
+  },
+  {
+   "name": "Taekwondo",
+   "share": 1.0
+  },
+  {
+   "name": "Badminton",
+   "share": 1.0
+  },
+  {
+   "name": "Table tennis",
+   "share": 1.0,
+   "aliases": [
+    "Ping pong"
+   ]
+  },
+  {
+   "name": "Rugby sevens",
+   "share": 0.6,
+   "aliases": [
+    "Rugby"
+   ]
+  },
+  {
+   "name": "Golf",
+   "share": 0.6
+  },
+  {
+   "name": "Shooting",
+   "share": 0.8
+  },
+  {
+   "name": "Canoeing",
+   "share": 0.6,
+   "aliases": [
+    "Kayaking",
+    "Canoe sprint",
+    "Canoe slalom"
+   ]
+  },
+  {
+   "name": "Handball",
+   "share": 0.6
+  },
+  {
+   "name": "Water polo",
+   "share": 0.6
+  },
+  {
+   "name": "Skateboarding",
+   "share": 0.6
+  },
+  {
+   "name": "Surfing",
+   "share": 0.6
+  },
+  {
+   "name": "Climbing",
+   "share": 0.5,
+   "aliases": [
+    "Sport climbing"
+   ]
+  },
+  {
+   "name": "Breaking",
+   "share": 0.3,
+   "aliases": [
+    "Breakdancing"
+   ]
+  },
+  {
+   "name": "Modern pentathlon",
+   "share": 0.3,
+   "aliases": [
+    "Pentathlon"
+   ]
+  },
+  {
+   "name": "Marathon swimming",
+   "share": 0.08,
+   "aliases": [
+    "Open water swimming"
+   ]
+  },
+  {
+   "name": "Artistic swimming",
+   "share": 0.2,
+   "aliases": [
+    "Synchronised swimming",
+    "Synchronized swimming"
+   ]
+  },
+  {
+   "name": "Trampoline",
+   "share": 0.3
+  },
+  {
+   "name": "BMX",
+   "share": 0.3
+  },
+  {
+   "name": "Mountain biking",
+   "share": 0.15
+  },
+  {
+   "name": "Rhythmic gymnastics",
+   "share": 0.15
+  },
+  {
+   "name": "Heptathlon",
+   "share": 0.2,
+   "aliases": [
+    "Decathlon"
+   ]
+  },
+  {
+   "name": "Marathon",
+   "share": 0.5
+  },
+  {
+   "name": "Race walking",
+   "share": 0.1,
+   "aliases": [
+    "Racewalking"
+   ]
+  },
+  {
+   "name": "Pole vault",
+   "share": 0.2
+  },
+  {
+   "name": "Javelin",
+   "share": 0.2
+  },
+  {
+   "name": "Discus",
+   "share": 0.1
+  },
+  {
+   "name": "Hammer throw",
+   "share": 0.1
+  },
+  {
+   "name": "Shot put",
+   "share": 0.15
+  },
+  {
+   "name": "Long jump",
+   "share": 0.2
+  },
+  {
+   "name": "High jump",
+   "share": 0.2
+  },
+  {
+   "name": "Triple jump",
+   "share": 0.1
+  },
+  {
+   "name": "Steeplechase",
+   "share": 0.06
+  },
+  {
+   "name": "Hurdles",
+   "share": 0.15
+  },
+  {
+   "name": "Kitesurfing",
+   "share": 0.04,
+   "aliases": [
+    "Kiteboarding"
+   ]
+  }
+ ]
+}

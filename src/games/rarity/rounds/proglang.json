@@ -1,0 +1,275 @@
+{
+ "id": "proglang",
+ "prompt": "Name a programming language",
+ "topic": "Computing",
+ "difficulty": "medium",
+ "source": "ai-estimated",
+ "method": "Shares are AI-estimated (by Claude) percentages of players who would give each answer first, judged from how famous the answer is, how directly it fits the prompt, and how large the answer pool is. Rarity = 40 × log10(100 ÷ share), capped at 100. They are estimates, not measured survey data.",
+ "answers": [
+  {
+   "name": "Python",
+   "share": 26.0
+  },
+  {
+   "name": "JavaScript",
+   "share": 12.0,
+   "aliases": [
+    "JS"
+   ]
+  },
+  {
+   "name": "Java",
+   "share": 12.0
+  },
+  {
+   "name": "C++",
+   "share": 7.0,
+   "aliases": [
+    "C plus plus",
+    "CPP"
+   ]
+  },
+  {
+   "name": "C",
+   "share": 5.0
+  },
+  {
+   "name": "HTML",
+   "share": 4.0
+  },
+  {
+   "name": "C#",
+   "share": 3.0,
+   "aliases": [
+    "C sharp"
+   ]
+  },
+  {
+   "name": "SQL",
+   "share": 3.0
+  },
+  {
+   "name": "Rust",
+   "share": 2.0
+  },
+  {
+   "name": "Go",
+   "share": 1.5,
+   "aliases": [
+    "Golang"
+   ]
+  },
+  {
+   "name": "Swift",
+   "share": 1.5
+  },
+  {
+   "name": "PHP",
+   "share": 1.5
+  },
+  {
+   "name": "Ruby",
+   "share": 1.2
+  },
+  {
+   "name": "TypeScript",
+   "share": 1.2
+  },
+  {
+   "name": "Kotlin",
+   "share": 0.6
+  },
+  {
+   "name": "R",
+   "share": 0.6
+  },
+  {
+   "name": "MATLAB",
+   "share": 0.5,
+   "aliases": [
+    "Matlab"
+   ]
+  },
+  {
+   "name": "Scratch",
+   "share": 1.0
+  },
+  {
+   "name": "Visual Basic",
+   "share": 0.6,
+   "aliases": [
+    "VB",
+    "VB.NET"
+   ]
+  },
+  {
+   "name": "Assembly",
+   "share": 0.5,
+   "aliases": [
+    "Assembly language",
+    "ASM"
+   ]
+  },
+  {
+   "name": "Perl",
+   "share": 0.4
+  },
+  {
+   "name": "Haskell",
+   "share": 0.4
+  },
+  {
+   "name": "Fortran",
+   "share": 0.3
+  },
+  {
+   "name": "COBOL",
+   "share": 0.3,
+   "aliases": [
+    "Cobol"
+   ]
+  },
+  {
+   "name": "Lua",
+   "share": 0.3
+  },
+  {
+   "name": "Lisp",
+   "share": 0.3,
+   "aliases": [
+    "Common Lisp"
+   ]
+  },
+  {
+   "name": "Pascal",
+   "share": 0.3
+  },
+  {
+   "name": "BASIC",
+   "share": 0.5,
+   "aliases": [
+    "Basic"
+   ]
+  },
+  {
+   "name": "Scala",
+   "share": 0.2
+  },
+  {
+   "name": "Julia",
+   "share": 0.2
+  },
+  {
+   "name": "Dart",
+   "share": 0.2
+  },
+  {
+   "name": "Objective-C",
+   "share": 0.2,
+   "aliases": [
+    "Objective C"
+   ]
+  },
+  {
+   "name": "Prolog",
+   "share": 0.15
+  },
+  {
+   "name": "Erlang",
+   "share": 0.1
+  },
+  {
+   "name": "Elixir",
+   "share": 0.1
+  },
+  {
+   "name": "Clojure",
+   "share": 0.08
+  },
+  {
+   "name": "OCaml",
+   "share": 0.08
+  },
+  {
+   "name": "F#",
+   "share": 0.06,
+   "aliases": [
+    "F sharp"
+   ]
+  },
+  {
+   "name": "Smalltalk",
+   "share": 0.06
+  },
+  {
+   "name": "Ada",
+   "share": 0.06
+  },
+  {
+   "name": "Zig",
+   "share": 0.05
+  },
+  {
+   "name": "Scheme",
+   "share": 0.06
+  },
+  {
+   "name": "Racket",
+   "share": 0.04
+  },
+  {
+   "name": "APL",
+   "share": 0.03
+  },
+  {
+   "name": "Bash",
+   "share": 0.3,
+   "aliases": [
+    "Shell"
+   ]
+  },
+  {
+   "name": "PowerShell",
+   "share": 0.1
+  },
+  {
+   "name": "Groovy",
+   "share": 0.05
+  },
+  {
+   "name": "Delphi",
+   "share": 0.05
+  },
+  {
+   "name": "Solidity",
+   "share": 0.05
+  },
+  {
+   "name": "Brainfuck",
+   "share": 0.1
+  },
+  {
+   "name": "Logo",
+   "share": 0.06
+  },
+  {
+   "name": "ALGOL",
+   "share": 0.03,
+   "aliases": [
+    "Algol"
+   ]
+  },
+  {
+   "name": "Simula",
+   "share": 0.02
+  },
+  {
+   "name": "Nim",
+   "share": 0.02
+  },
+  {
+   "name": "Crystal",
+   "share": 0.02
+  }
+ ]
+}

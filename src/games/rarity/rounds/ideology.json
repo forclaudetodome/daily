@@ -1,0 +1,240 @@
+{
+ "id": "ideology",
+ "prompt": "Name a political ideology",
+ "topic": "Political ideologies",
+ "difficulty": "medium",
+ "source": "ai-estimated",
+ "method": "Shares are AI-estimated (by Claude) percentages of players who would give each answer first, judged from how famous the answer is, how directly it fits the prompt, and how large the answer pool is. Rarity = 40 × log10(100 ÷ share), capped at 100. They are estimates, not measured survey data.",
+ "answers": [
+  {
+   "name": "Communism",
+   "share": 18.0
+  },
+  {
+   "name": "Socialism",
+   "share": 14.0
+  },
+  {
+   "name": "Capitalism",
+   "share": 10.0
+  },
+  {
+   "name": "Liberalism",
+   "share": 9.0
+  },
+  {
+   "name": "Conservatism",
+   "share": 9.0
+  },
+  {
+   "name": "Fascism",
+   "share": 8.0
+  },
+  {
+   "name": "Anarchism",
+   "share": 5.0,
+   "aliases": [
+    "Anarchy"
+   ]
+  },
+  {
+   "name": "Democracy",
+   "share": 3.0,
+   "aliases": [
+    "Liberal democracy"
+   ]
+  },
+  {
+   "name": "Marxism",
+   "share": 3.0
+  },
+  {
+   "name": "Nationalism",
+   "share": 3.0
+  },
+  {
+   "name": "Feminism",
+   "share": 2.0
+  },
+  {
+   "name": "Libertarianism",
+   "share": 2.0
+  },
+  {
+   "name": "Environmentalism",
+   "share": 1.5,
+   "aliases": [
+    "Green politics",
+    "Ecologism"
+   ]
+  },
+  {
+   "name": "Social democracy",
+   "share": 1.5
+  },
+  {
+   "name": "Authoritarianism",
+   "share": 1.0,
+   "aliases": [
+    "Totalitarianism"
+   ]
+  },
+  {
+   "name": "Neoliberalism",
+   "share": 1.0
+  },
+  {
+   "name": "Populism",
+   "share": 1.0
+  },
+  {
+   "name": "Nazism",
+   "share": 1.2,
+   "aliases": [
+    "National Socialism"
+   ]
+  },
+  {
+   "name": "Leninism",
+   "share": 0.5,
+   "aliases": [
+    "Marxism-Leninism"
+   ]
+  },
+  {
+   "name": "Maoism",
+   "share": 0.5
+  },
+  {
+   "name": "Trotskyism",
+   "share": 0.4
+  },
+  {
+   "name": "Stalinism",
+   "share": 0.3
+  },
+  {
+   "name": "Monarchism",
+   "share": 0.4,
+   "aliases": [
+    "Absolute monarchy"
+   ]
+  },
+  {
+   "name": "Theocracy",
+   "share": 0.4,
+   "aliases": [
+    "Islamism"
+   ]
+  },
+  {
+   "name": "Neoconservatism",
+   "share": 0.3
+  },
+  {
+   "name": "Anarcho-capitalism",
+   "share": 0.3,
+   "aliases": [
+    "Anarcho capitalism"
+   ]
+  },
+  {
+   "name": "Syndicalism",
+   "share": 0.2,
+   "aliases": [
+    "Anarcho-syndicalism"
+   ]
+  },
+  {
+   "name": "Christian democracy",
+   "share": 0.2
+  },
+  {
+   "name": "Utilitarianism",
+   "share": 0.3
+  },
+  {
+   "name": "Multiculturalism",
+   "share": 0.3
+  },
+  {
+   "name": "Globalism",
+   "share": 0.3
+  },
+  {
+   "name": "Isolationism",
+   "share": 0.2
+  },
+  {
+   "name": "Imperialism",
+   "share": 0.4
+  },
+  {
+   "name": "Zionism",
+   "share": 0.3
+  },
+  {
+   "name": "Pan-Africanism",
+   "share": 0.15
+  },
+  {
+   "name": "Distributism",
+   "share": 0.05
+  },
+  {
+   "name": "Mutualism",
+   "share": 0.05
+  },
+  {
+   "name": "Corporatism",
+   "share": 0.1
+  },
+  {
+   "name": "Third Way",
+   "share": 0.2
+  },
+  {
+   "name": "One-nation conservatism",
+   "share": 0.2,
+   "aliases": [
+    "One nation conservatism"
+   ]
+  },
+  {
+   "name": "Thatcherism",
+   "share": 0.4
+  },
+  {
+   "name": "Juche",
+   "share": 0.15
+  },
+  {
+   "name": "Eco-socialism",
+   "share": 0.1
+  },
+  {
+   "name": "Technocracy",
+   "share": 0.15
+  },
+  {
+   "name": "Federalism",
+   "share": 0.2
+  },
+  {
+   "name": "Republicanism",
+   "share": 0.3
+  },
+  {
+   "name": "Paleoconservatism",
+   "share": 0.05
+  },
+  {
+   "name": "Accelerationism",
+   "share": 0.05
+  },
+  {
+   "name": "Agrarianism",
+   "share": 0.05
+  }
+ ]
+}

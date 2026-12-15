@@ -1,0 +1,264 @@
+{
+ "id": "africa",
+ "prompt": "Name a country in Africa",
+ "topic": "World geography",
+ "difficulty": "medium",
+ "source": "ai-estimated",
+ "method": "Shares are AI-estimated (by Claude) percentages of players who would give each answer first, judged from how famous the answer is, how directly it fits the prompt, and how large the answer pool is. Rarity = 40 × log10(100 ÷ share), capped at 100. They are estimates, not measured survey data.",
+ "answers": [
+  {
+   "name": "Nigeria",
+   "share": 13.0,
+   "aliases": [
+    "Federal Republic of Nigeria"
+   ]
+  },
+  {
+   "name": "Egypt",
+   "share": 13.0
+  },
+  {
+   "name": "South Africa",
+   "share": 12.0,
+   "aliases": [
+    "RSA"
+   ]
+  },
+  {
+   "name": "Kenya",
+   "share": 9.0
+  },
+  {
+   "name": "Ethiopia",
+   "share": 5.0
+  },
+  {
+   "name": "Ghana",
+   "share": 5.0
+  },
+  {
+   "name": "Morocco",
+   "share": 5.0
+  },
+  {
+   "name": "Madagascar",
+   "share": 3.0
+  },
+  {
+   "name": "Uganda",
+   "share": 2.5
+  },
+  {
+   "name": "Tanzania",
+   "share": 2.5
+  },
+  {
+   "name": "Algeria",
+   "share": 2.0
+  },
+  {
+   "name": "Somalia",
+   "share": 2.0
+  },
+  {
+   "name": "Zimbabwe",
+   "share": 2.0
+  },
+  {
+   "name": "Sudan",
+   "share": 1.8
+  },
+  {
+   "name": "Libya",
+   "share": 1.8
+  },
+  {
+   "name": "Tunisia",
+   "share": 1.5
+  },
+  {
+   "name": "Rwanda",
+   "share": 1.5
+  },
+  {
+   "name": "Senegal",
+   "share": 1.2
+  },
+  {
+   "name": "Cameroon",
+   "share": 1.0
+  },
+  {
+   "name": "Congo",
+   "share": 1.0,
+   "aliases": [
+    "Republic of the Congo",
+    "Congo-Brazzaville"
+   ]
+  },
+  {
+   "name": "Democratic Republic of the Congo",
+   "share": 1.2,
+   "aliases": [
+    "DRC",
+    "DR Congo",
+    "Congo-Kinshasa"
+   ]
+  },
+  {
+   "name": "Mali",
+   "share": 0.9
+  },
+  {
+   "name": "Zambia",
+   "share": 0.9
+  },
+  {
+   "name": "Namibia",
+   "share": 0.8
+  },
+  {
+   "name": "Botswana",
+   "share": 0.8
+  },
+  {
+   "name": "Angola",
+   "share": 0.8
+  },
+  {
+   "name": "Mozambique",
+   "share": 0.7
+  },
+  {
+   "name": "Ivory Coast",
+   "share": 0.6,
+   "aliases": [
+    "Cote d'Ivoire",
+    "Côte d'Ivoire"
+   ]
+  },
+  {
+   "name": "Sierra Leone",
+   "share": 0.5
+  },
+  {
+   "name": "Chad",
+   "share": 0.5
+  },
+  {
+   "name": "Niger",
+   "share": 0.5
+  },
+  {
+   "name": "Liberia",
+   "share": 0.4
+  },
+  {
+   "name": "Malawi",
+   "share": 0.4
+  },
+  {
+   "name": "Gambia",
+   "share": 0.4,
+   "aliases": [
+    "The Gambia"
+   ]
+  },
+  {
+   "name": "South Sudan",
+   "share": 0.4
+  },
+  {
+   "name": "Eritrea",
+   "share": 0.3
+  },
+  {
+   "name": "Burkina Faso",
+   "share": 0.3
+  },
+  {
+   "name": "Mauritius",
+   "share": 0.3
+  },
+  {
+   "name": "Seychelles",
+   "share": 0.25
+  },
+  {
+   "name": "Lesotho",
+   "share": 0.2
+  },
+  {
+   "name": "Eswatini",
+   "share": 0.2,
+   "aliases": [
+    "Swaziland"
+   ]
+  },
+  {
+   "name": "Benin",
+   "share": 0.2
+  },
+  {
+   "name": "Togo",
+   "share": 0.2
+  },
+  {
+   "name": "Guinea",
+   "share": 0.2
+  },
+  {
+   "name": "Gabon",
+   "share": 0.2
+  },
+  {
+   "name": "Mauritania",
+   "share": 0.2
+  },
+  {
+   "name": "Cape Verde",
+   "share": 0.15,
+   "aliases": [
+    "Cabo Verde"
+   ]
+  },
+  {
+   "name": "Djibouti",
+   "share": 0.15
+  },
+  {
+   "name": "Burundi",
+   "share": 0.15
+  },
+  {
+   "name": "Central African Republic",
+   "share": 0.15,
+   "aliases": [
+    "CAR"
+   ]
+  },
+  {
+   "name": "Equatorial Guinea",
+   "share": 0.12
+  },
+  {
+   "name": "Guinea-Bissau",
+   "share": 0.1,
+   "aliases": [
+    "Guinea Bissau"
+   ]
+  },
+  {
+   "name": "Comoros",
+   "share": 0.08
+  },
+  {
+   "name": "Sao Tome and Principe",
+   "share": 0.06,
+   "aliases": [
+    "São Tomé and Príncipe",
+    "Sao Tome"
+   ]
+  }
+ ]
+}

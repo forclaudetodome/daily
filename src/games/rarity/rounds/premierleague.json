@@ -1,0 +1,329 @@
+{
+ "id": "premierleague",
+ "prompt": "Name a club that has played in the Premier League",
+ "topic": "Premier League football",
+ "difficulty": "easy",
+ "source": "ai-estimated",
+ "method": "Shares are AI-estimated (by Claude) percentages of players who would give each answer first, judged from how famous the answer is, how directly it fits the prompt, and how large the answer pool is. Rarity = 40 × log10(100 ÷ share), capped at 100. They are estimates, not measured survey data.",
+ "answers": [
+  {
+   "name": "Manchester United",
+   "share": 16.0,
+   "aliases": [
+    "Man United",
+    "Man Utd",
+    "Manchester Utd"
+   ]
+  },
+  {
+   "name": "Liverpool",
+   "share": 14.0
+  },
+  {
+   "name": "Arsenal",
+   "share": 12.0
+  },
+  {
+   "name": "Chelsea",
+   "share": 11.0
+  },
+  {
+   "name": "Manchester City",
+   "share": 10.0,
+   "aliases": [
+    "Man City"
+   ]
+  },
+  {
+   "name": "Tottenham Hotspur",
+   "share": 7.0,
+   "aliases": [
+    "Tottenham",
+    "Spurs"
+   ]
+  },
+  {
+   "name": "Newcastle United",
+   "share": 4.0,
+   "aliases": [
+    "Newcastle"
+   ]
+  },
+  {
+   "name": "Everton",
+   "share": 3.0
+  },
+  {
+   "name": "Aston Villa",
+   "share": 3.0,
+   "aliases": [
+    "Villa"
+   ]
+  },
+  {
+   "name": "West Ham United",
+   "share": 3.0,
+   "aliases": [
+    "West Ham"
+   ]
+  },
+  {
+   "name": "Leeds United",
+   "share": 2.0,
+   "aliases": [
+    "Leeds"
+   ]
+  },
+  {
+   "name": "Leicester City",
+   "share": 2.0,
+   "aliases": [
+    "Leicester"
+   ]
+  },
+  {
+   "name": "Brighton & Hove Albion",
+   "share": 1.5,
+   "aliases": [
+    "Brighton",
+    "Brighton and Hove Albion"
+   ]
+  },
+  {
+   "name": "Wolverhampton Wanderers",
+   "share": 1.2,
+   "aliases": [
+    "Wolves",
+    "Wolverhampton"
+   ]
+  },
+  {
+   "name": "Southampton",
+   "share": 1.0
+  },
+  {
+   "name": "Crystal Palace",
+   "share": 1.0,
+   "aliases": [
+    "Palace"
+   ]
+  },
+  {
+   "name": "Nottingham Forest",
+   "share": 1.0,
+   "aliases": [
+    "Forest",
+    "Nott'm Forest"
+   ]
+  },
+  {
+   "name": "Fulham",
+   "share": 0.8
+  },
+  {
+   "name": "Brentford",
+   "share": 0.7
+  },
+  {
+   "name": "Sunderland",
+   "share": 0.6
+  },
+  {
+   "name": "Burnley",
+   "share": 0.6
+  },
+  {
+   "name": "Bournemouth",
+   "share": 0.6,
+   "aliases": [
+    "AFC Bournemouth"
+   ]
+  },
+  {
+   "name": "Norwich City",
+   "share": 0.5,
+   "aliases": [
+    "Norwich"
+   ]
+  },
+  {
+   "name": "Watford",
+   "share": 0.5
+  },
+  {
+   "name": "Sheffield United",
+   "share": 0.4,
+   "aliases": [
+    "Sheffield Utd"
+   ]
+  },
+  {
+   "name": "West Bromwich Albion",
+   "share": 0.4,
+   "aliases": [
+    "West Brom",
+    "WBA"
+   ]
+  },
+  {
+   "name": "Blackburn Rovers",
+   "share": 0.4,
+   "aliases": [
+    "Blackburn"
+   ]
+  },
+  {
+   "name": "Stoke City",
+   "share": 0.3,
+   "aliases": [
+    "Stoke"
+   ]
+  },
+  {
+   "name": "Middlesbrough",
+   "share": 0.3,
+   "aliases": [
+    "Boro"
+   ]
+  },
+  {
+   "name": "Bolton Wanderers",
+   "share": 0.3,
+   "aliases": [
+    "Bolton"
+   ]
+  },
+  {
+   "name": "Swansea City",
+   "share": 0.3,
+   "aliases": [
+    "Swansea"
+   ]
+  },
+  {
+   "name": "Ipswich Town",
+   "share": 0.3,
+   "aliases": [
+    "Ipswich"
+   ]
+  },
+  {
+   "name": "Sheffield Wednesday",
+   "share": 0.2
+  },
+  {
+   "name": "Wigan Athletic",
+   "share": 0.2,
+   "aliases": [
+    "Wigan"
+   ]
+  },
+  {
+   "name": "Hull City",
+   "share": 0.2,
+   "aliases": [
+    "Hull"
+   ]
+  },
+  {
+   "name": "Cardiff City",
+   "share": 0.2,
+   "aliases": [
+    "Cardiff"
+   ]
+  },
+  {
+   "name": "Queens Park Rangers",
+   "share": 0.2,
+   "aliases": [
+    "QPR"
+   ]
+  },
+  {
+   "name": "Derby County",
+   "share": 0.2,
+   "aliases": [
+    "Derby"
+   ]
+  },
+  {
+   "name": "Birmingham City",
+   "share": 0.2,
+   "aliases": [
+    "Birmingham"
+   ]
+  },
+  {
+   "name": "Portsmouth",
+   "share": 0.2
+  },
+  {
+   "name": "Charlton Athletic",
+   "share": 0.12,
+   "aliases": [
+    "Charlton"
+   ]
+  },
+  {
+   "name": "Coventry City",
+   "share": 0.12,
+   "aliases": [
+    "Coventry"
+   ]
+  },
+  {
+   "name": "Huddersfield Town",
+   "share": 0.12,
+   "aliases": [
+    "Huddersfield"
+   ]
+  },
+  {
+   "name": "Luton Town",
+   "share": 0.15,
+   "aliases": [
+    "Luton"
+   ]
+  },
+  {
+   "name": "Reading",
+   "share": 0.1
+  },
+  {
+   "name": "Wimbledon",
+   "share": 0.08,
+   "aliases": [
+    "Wimbledon FC"
+   ]
+  },
+  {
+   "name": "Bradford City",
+   "share": 0.06,
+   "aliases": [
+    "Bradford"
+   ]
+  },
+  {
+   "name": "Barnsley",
+   "share": 0.05
+  },
+  {
+   "name": "Blackpool",
+   "share": 0.06
+  },
+  {
+   "name": "Oldham Athletic",
+   "share": 0.03,
+   "aliases": [
+    "Oldham"
+   ]
+  },
+  {
+   "name": "Swindon Town",
+   "share": 0.03,
+   "aliases": [
+    "Swindon"
+   ]
+  }
+ ]
+}
