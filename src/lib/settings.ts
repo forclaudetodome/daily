@@ -57,7 +57,7 @@ export const DEFAULT_SETTINGS: Settings = {
     unsolvedPenalty: 2,
     hardMode: false,
   },
-  parBands: [95, 85, 70, 55, 40],
+  parBands: [98, 93, 85, 70, 50],
 }
 
 function merge(s: Partial<Settings>): Settings {

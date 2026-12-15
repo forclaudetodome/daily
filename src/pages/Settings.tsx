@@ -114,7 +114,7 @@ export default function SettingsPage() {
       <h2 className="mt-10 text-xs font-semibold uppercase tracking-[0.12em] text-ink-2">Par thresholds</h2>
       <section className="mt-3 card px-5 py-4">
         <p className="text-xs text-ink-2">
-          For games with percentage-based performance (Margin, Rarity), the minimum % needed for each result. Other games define par in their rules.
+          Margin scores as a % of the best possible profit. Set the minimum % needed for each result. Other games define par in their rules.
         </p>
         <div className="mt-3 flex flex-wrap gap-3">
           {s.parBands.map((v, i) => (
