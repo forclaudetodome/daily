@@ -28,7 +28,7 @@ All 12 games are playable end to end in daily and practice modes. Unit tests pas
 1. **Margin (economics):** hidden linear demand Q = a − bP and a known cost. Six weekly prices. A shock at week 4 or 5 (demand ×0.65–1.4, or a cost change) forces re-estimation. Score = profit ÷ optimal profit.
 2. **Bust (probability/strategy):** 40-card daily deck, 5 rounds. A repeated value busts the round. Bank 6+ cards for double points. Bust chance and a remaining-card tracker are shown. Par = a 35%-threshold strategy on the same deck.
 3. **Odds (probability):** 15 generators with exact answers (dice, coins, urns, birthdays, Monty Hall, Bayes, derangements…). Gaussian scoring on percentage-point error.
-4. **Chain (relationships):** about 600 compound pairs form a graph. A daily random walk of 6 words. Any word that links both neighbours is accepted. Strokes for revealed letters and wrong guesses.
+4. **Chain (relationships):** about 500 compound pairs form a graph. A daily random walk of 6 words. Any word that links both neighbours is accepted. Strokes for revealed letters and wrong guesses.
 5. **Rank (geography/deduction):** order 5 countries by a stat, with positional feedback and locked greens. Countries are chosen with enforced separation so approximate data can't flip the order.
 6. **Next (maths/patterns):** five sequences from tiered generators (arithmetic → factorial/tribonacci). A miss reveals the first differences.
 
